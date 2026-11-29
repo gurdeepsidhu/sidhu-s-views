@@ -1,14 +1,12 @@
-const CACHE_NAME = "sidhus-views-cache-v14";
+const CACHE_NAME = "sidhus-views-cache-v15";
 const urlsToCache = [
   "./",
   "index.html",
   "about.html",
   "explore.html",
   "journal.html",
-  "creative-writing.html",
-  "creative-writing-hindi-poetry.html",
-  "poem-shilpkar-aur-pashan.html",
-  "images/sculpture_watermark.jpg",
+  "article-winter-slow-self-care-busy-women-hi.html",
+  "article-winter-slow-self-care-busy-women.html",
   "article-modern-vs-traditional-indian-home-hi.html",
   "article-modern-vs-traditional-indian-home.html",
   "article-cozy-winter-home-decor-hi.html",

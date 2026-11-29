@@ -73,6 +73,46 @@
   ],
   "articles": [
     {
+      "id": "article-winter-slow-self-care-busy-women-hi",
+      "file": "article-winter-slow-self-care-busy-women-hi.html",
+      "url": "https://gurdeepsidhu.github.io/sidhu-s-views/article-winter-slow-self-care-busy-women-hi.html",
+      "title": "सर्दियों में खुद के लिए 15 मिनट: व्यस्त महिलाओं के लिए आसान विंटर सेल्फ-केयर और रसोई का निखार",
+      "category": "lifestyle",
+      "categoryLabel": "धीमा जीवन और सलीका (हिंदी)",
+      "pillar": 4,
+      "publishDate": "2026-11-29",
+      "lastmod": "2026-11-29",
+      "priority": "0.9",
+      "description": "सर्दियों की भागदौड़ में महिलाओं के लिए आसान, बिना झंझट वाली देसी सेल्फ-केयर गाइड। सिंक के पास हैंड केयर, सोने से पहले नाभि और पलकों पर कैस्टर ऑयल, डाइनिंग टेबल पर भुने बीज और 15 मिनट की शांति। लेखिका: गुरदीप सिधू (Gurdeep Sidhu)।",
+      "heroImage": "images/winter_self_care_hero.jpg",
+      "readTime": "10 min read",
+      "relatedArticles": [
+        "article-effortless-festive-wardrobe-hi.html",
+        "article-slow-morning-ritual-hi.html"
+      ],
+      "indexable": true
+    },
+    {
+      "id": "article-winter-slow-self-care-busy-women",
+      "file": "article-winter-slow-self-care-busy-women.html",
+      "url": "https://gurdeepsidhu.github.io/sidhu-s-views/article-winter-slow-self-care-busy-women.html",
+      "title": "The Art of Winter Slowdown: Realistic Self-Care, Kitchen Glow & Smart Habits for Busy Women",
+      "category": "lifestyle",
+      "categoryLabel": "Slow Living & Habits",
+      "pillar": 4,
+      "publishDate": "2026-11-29",
+      "lastmod": "2026-11-29",
+      "priority": "0.9",
+      "description": "A warm, witty, and deeply practical winter self-care guide for busy women. Learn spatial habit-stacking, kitchen sink hacks, bedside night stations, dining table seeds, and 15-minute mindful rituals without rigid routines. By Gurdeep Sidhu.",
+      "heroImage": "images/winter_self_care_hero.jpg",
+      "readTime": "10 min read",
+      "relatedArticles": [
+        "article-effortless-festive-wardrobe.html",
+        "article-slow-morning-ritual.html"
+      ],
+      "indexable": true
+    },
+    {
       "id": "article-modern-vs-traditional-indian-home-hi",
       "file": "article-modern-vs-traditional-indian-home-hi.html",
       "url": "https://gurdeepsidhu.github.io/sidhu-s-views/article-modern-vs-traditional-indian-home-hi.html",
