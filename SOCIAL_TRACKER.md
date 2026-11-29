@@ -31,7 +31,7 @@ Whenever an article is published or shared, this file is updated immediately.
 | 12 | **Udaipur on a Budget** (`article-udaipur-budget-travel-guide.html`) | Travel | ✅ Published (Nov 12) | ⏳ Queued (`r/travelindia`) | ⏳ Posting Now | 🔄 Auto-Syncing (rss.xml) |
 | 13 | **Cozy Winter Home Styling Under ₹2,000** (`article-cozy-winter-home-decor.html`) | Decor | ⏳ Queued Import | ⏳ Queued (`r/IndianHomeDecor`) | ⏳ Queued | 🔄 Auto-Syncing (rss.xml) |
 | 14 | **एक परफेक्ट मकान से खूबसूरत घर तक / The Soulful Indian Home** (`article-modern-vs-traditional-indian-home-hi.html` & `article-modern-vs-traditional-indian-home.html`) | Decor | ⏳ Queued Import | ⏳ Queued (`r/IndianHomeDecor` / `r/indiasocial`) | ⏳ Queued | 🔄 Auto-Syncing (rss.xml) |
-| 15 | **The Art of Winter Slowdown / सर्दियों में खुद के लिए 15 मिनट** (`article-winter-slow-self-care-busy-women.html` & `article-winter-slow-self-care-busy-women-hi.html`) | Lifestyle | ⏳ Queued Import | ⏳ Ready (`r/TwoXIndia` / `r/indiasocial`) | ⏳ Ready | 🔄 Auto-Syncing (rss.xml) |
+| 15 | **Winter Self-Care for Busy Women / सर्दियों में व्यस्त महिलाओं के लिए आसान सेल्फ-केयर गाइड** (`article-winter-slow-self-care-busy-women.html` & `article-winter-slow-self-care-busy-women-hi.html`) | Lifestyle | ⏳ Queued Import | ⏳ Ready (`r/TwoXIndia` / `r/indiasocial`) | ⏳ Ready | 🔄 Auto-Syncing (rss.xml) |
 
 ---
 
@@ -39,7 +39,7 @@ Whenever an article is published or shared, this file is updated immediately.
 
 ### 29 November 2026
 1. **Website Publication & Pillar 4 Reinforcement**:
-   - ✅ Published synchronized bilingual pair: *The Art of Winter Slowdown: Realistic Self-Care, Kitchen Glow & Smart Habits for Busy Women* (`article-winter-slow-self-care-busy-women.html` & `article-winter-slow-self-care-busy-women-hi.html`). Includes spatial habit-stacking, kitchen sink moisture sealing, bedside table night sanctuary (castor oil on lashes/brows for sleep, mustard oil/ghee in belly button, socks for cracked heels), dining table seed jar (til, flax, pumpkin), golden roasted makhanas for 5 PM snacks, raw potato dark circle hack while cooking, washbasin besan-haldi cleanser, and 15-minute sacred mindful pause in winter sun.
+   - ✅ Published synchronized bilingual pair: *Winter Self-Care for Busy Women: Realistic Habits, Kitchen Glow & Wholesome Nutrition / सर्दियों में व्यस्त महिलाओं के लिए आसान सेल्फ-केयर गाइड: स्मार्ट आदतें, रसोई का निखार और सही खान-पान* (`article-winter-slow-self-care-busy-women.html` & `article-winter-slow-self-care-busy-women-hi.html`). Includes spatial habit-stacking, kitchen sink moisture sealing (almond/sesame oil or hand cream), bedside table night sanctuary (castor oil on lashes/brows for deep sleep, mustard oil/ghee in belly button, socks for cracked heels), dining table seed jar (til, flax, pumpkin), golden roasted makhanas for 5 PM snacks, raw potato/cucumber dark circle hack while cooking, washbasin besan-haldi gentle cleanser, and 15-minute sacred mindful pause in winter sun.
    - ✅ Registered in `articles.json` under Pillar 4 (Slow Living & Habits).
    - ✅ Added to `explore.html`, `journal.html`, and `index.html`.
    - ✅ `python publish.py --validate` and `python publish.py --build` passed with 0 errors across 7 pages and 30 articles (37 URLs in sitemap).
