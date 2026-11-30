@@ -31,7 +31,7 @@ Whenever an article is published or shared, this file is updated immediately.
 | 12 | **Udaipur on a Budget** (`article-udaipur-budget-travel-guide.html`) | Travel | ✅ Published (Nov 12) | ⏳ Queued (`r/travelindia`) | ⏳ Posting Now | 🔄 Auto-Syncing (rss.xml) |
 | 13 | **Cozy Winter Home Styling Under ₹2,000** (`article-cozy-winter-home-decor.html`) | Decor | ⏳ Queued Import | ⏳ Queued (`r/IndianHomeDecor`) | ⏳ Queued | 🔄 Auto-Syncing (rss.xml) |
 | 14 | **एक परफेक्ट मकान से खूबसूरत घर तक / The Soulful Indian Home** (`article-modern-vs-traditional-indian-home-hi.html` & `article-modern-vs-traditional-indian-home.html`) | Decor | ⏳ Queued Import | ⏳ Queued (`r/IndianHomeDecor` / `r/indiasocial`) | ⏳ Queued | 🔄 Auto-Syncing (rss.xml) |
-| 15 | **Winter Self-Care for Busy Women / सर्दियों में व्यस्त महिलाओं के लिए आसान सेल्फ-केयर गाइड** (`article-winter-slow-self-care-busy-women.html` & `article-winter-slow-self-care-busy-women-hi.html`) | Lifestyle | ⏳ Queued Import | ⏳ Ready (`r/TwoXIndia` / `r/indiasocial`) | ⏳ Ready | 🔄 Auto-Syncing (rss.xml) |
+| 15 | **Winter Self-Care for Busy Women / सर्दियों की नरम धूप और हमारा अपना ख्याल** (`article-winter-slow-self-care-busy-women.html` & `article-winter-slow-self-care-busy-women-hi.html`) | Lifestyle | ⏳ Queued Import | ⏳ Ready (`r/TwoXIndia` / `r/indiasocial`) | ⏳ Ready | 🔄 Auto-Syncing (rss.xml) |
 
 ---
 
