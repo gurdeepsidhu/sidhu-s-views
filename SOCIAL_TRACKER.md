@@ -31,7 +31,7 @@ Whenever an article is published or shared, this file is updated immediately.
 | 12 | **Udaipur on a Budget** (`article-udaipur-budget-travel-guide.html`) | Travel | ✅ Published (Nov 12) | ⏳ Queued (`r/travelindia`) | ⏳ Posting Now | 🔄 Auto-Syncing (rss.xml) |
 | 13 | **Cozy Winter Home Styling Under ₹2,000** (`article-cozy-winter-home-decor.html`) | Decor | ⏳ Queued Import | ⏳ Queued (`r/IndianHomeDecor`) | ⏳ Queued | 🔄 Auto-Syncing (rss.xml) |
 | 14 | **एक परफेक्ट मकान से खूबसूरत घर तक / The Soulful Indian Home** (`article-modern-vs-traditional-indian-home-hi.html` & `article-modern-vs-traditional-indian-home.html`) | Decor | ⏳ Queued Import | ⏳ Queued (`r/IndianHomeDecor` / `r/indiasocial`) | ⏳ Queued | 🔄 Auto-Syncing (rss.xml) |
-| 15 | **Winter Self-Care for Busy Women / सर्दियों की नरम धूप और हमारा अपना ख्याल** (`article-winter-slow-self-care-busy-women.html` & `article-winter-slow-self-care-busy-women-hi.html`) | Lifestyle | ✅ [Published on Medium (Nov 30)](https://medium.com/@gurdeepsidhu171/the-realistic-winter-self-care-guide-for-busy-women-5-smart-pillars-for-head-to-toe-glow-81ff6f55bcd0) | ⏳ Ready (`r/TwoXIndia` / `r/indiasocial`) | ⏳ Ready | 🔄 Auto-Syncing (rss.xml) |
+| 15 | **Winter Self-Care for Busy Women / सर्दियों की नरम धूप और हमारा अपना ख्याल** (`article-winter-slow-self-care-busy-women.html` & `article-winter-slow-self-care-busy-women-hi.html`) | Lifestyle | ✅ [Published on Medium (Nov 30)](https://medium.com/@gurdeepsidhu171/the-realistic-winter-self-care-guide-for-busy-women-5-smart-pillars-for-head-to-toe-glow-81ff6f55bcd0) | ⏳ Ready (`r/TwoXIndia` / `r/indiasocial`) | ⏳ Ready | ✅ **Pinned (Nov 30)** &amp; 🔄 Auto-Syncing (rss.xml) |
 
 ---
 
@@ -41,7 +41,9 @@ Whenever an article is published or shared, this file is updated immediately.
 1. **Medium Publication (`@gurdeepsidhu171`)**:
    - ✅ Published: [*The Realistic Winter Self-Care Guide for Busy Women: 5 Smart Pillars for Head-to-Toe Glow*](https://medium.com/@gurdeepsidhu171/the-realistic-winter-self-care-guide-for-busy-women-5-smart-pillars-for-head-to-toe-glow-81ff6f55bcd0) with topics `Self Care`, `Slow Living`, `Winter`, `Lifestyle`, `Mindfulness`.
    - ✅ Canonical link safely points back to `https://gurdeepsidhu.github.io/sidhu-s-views/article-winter-slow-self-care-busy-women.html`.
-2. **Website Synchronized Bilingual Pair Refinement**:
+2. **Pinterest Publication (`gurdeepsidhu171`)**:
+   - ✅ Published rich pin: *Winter Self-Care for Busy Women: Realistic Habits, Kitchen Glow & Wholesome Nutrition* with window light hero imagery and direct link to the published guide.
+3. **Website Synchronized Bilingual Pair Refinement**:
    - ✅ English Edition updated with clean, universally accessible English for global readers (*tea*, *whole-wheat dough*, *roasted lotus seeds*, *wild turmeric*, *chickpea flour*, *pink rock salt*, *bedtime navel oil habit*).
    - ✅ Hindi Edition refined with Gurdeep's genuine prose: *सर्दियों की नरम धूप और हमारा अपना ख्याल*, featuring *सारांश: सर्दियों की देखभाल*, responsive cheat-sheet table, and interactive FAQs.
    - ✅ Rebuilt and validated via `publish.py` with 0 errors across 7 pages, 30 articles, and 37 URLs.
