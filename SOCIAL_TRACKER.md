@@ -1,6 +1,6 @@
 # SOCIAL_TRACKER.md — Sidhu's Views Social Media & Syndication Tracker
 
-Last Updated: November 16, 2026
+Last Updated: December 14, 2026
 
 This tracker records every post, story, thread, and pin shared across all external platforms:
 - **Medium**: [`@gurdeepsidhu171`](https://medium.com/@gurdeepsidhu171)
@@ -32,10 +32,16 @@ Whenever an article is published or shared, this file is updated immediately.
 | 13 | **Cozy Winter Home Styling Under ₹2,000** (`article-cozy-winter-home-decor.html`) | Decor | ⏳ Queued Import | ⏳ Queued (`r/IndianHomeDecor`) | ⏳ Queued | 🔄 Auto-Syncing (rss.xml) |
 | 14 | **एक परफेक्ट मकान से खूबसूरत घर तक / The Soulful Indian Home** (`article-modern-vs-traditional-indian-home-hi.html` & `article-modern-vs-traditional-indian-home.html`) | Decor | ⏳ Queued Import | ⏳ Queued (`r/IndianHomeDecor` / `r/indiasocial`) | ⏳ Queued | 🔄 Auto-Syncing (rss.xml) |
 | 15 | **Winter Self-Care for Busy Women / सर्दियों की नरम धूप और हमारा अपना ख्याल** (`article-winter-slow-self-care-busy-women.html` & `article-winter-slow-self-care-busy-women-hi.html`) | Lifestyle | ✅ [Published on Medium (Nov 30)](https://medium.com/@gurdeepsidhu171/the-realistic-winter-self-care-guide-for-busy-women-5-smart-pillars-for-head-to-toe-glow-81ff6f55bcd0) | ⏳ Ready (`r/TwoXIndia` / `r/indiasocial`) | ⏳ Ready | ✅ **Pinned (Nov 30)** &amp; 🔄 Auto-Syncing (rss.xml) |
+| 16 | **White Razais, Sunlit Cots & Gajar ka Halwa / सफ़ेद रज़ाई, धूप की चारपाई और गाजर का हलवा** (`article-90s-winter-childhood-memories.html` & `article-90s-winter-childhood-memories-hi.html`) | Journal | ⏳ Ready to Import | ⏳ Ready (`r/indiasocial` / `r/Hindi`) | ⏳ Ready | 🔄 Auto-Syncing (rss.xml) |
 
 ---
 
 ## 📅 Chronological Activity Log
+
+### 14 December 2026
+1. **Website Publication (Pillar 3 — Journal & Nostalgia)**:
+   - ✅ Published synchronized bilingual pair: *White Razais, Sunlit Cots & Gajar ka Halwa: A 90s Childhood Winter / सफ़ेद रज़ाई, धूप की चारपाई और गाजर का हलवा: 90 के दशक की एक सर्द याद* (`article-90s-winter-childhood-memories.html` & `article-90s-winter-childhood-memories-hi.html`).
+   - ✅ Registered in `articles.json` under Pillar 3 (`journal`) and linked from `explore.html`, `journal.html`, and `index.html`.
 
 ### 30 November 2026
 1. **Medium Publication (`@gurdeepsidhu171`)**:

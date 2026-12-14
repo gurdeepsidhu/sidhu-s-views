@@ -73,6 +73,46 @@
   ],
   "articles": [
     {
+      "id": "article-90s-winter-childhood-memories-hi",
+      "file": "article-90s-winter-childhood-memories-hi.html",
+      "url": "https://gurdeepsidhu.github.io/sidhu-s-views/article-90s-winter-childhood-memories-hi.html",
+      "title": "सफ़ेद रज़ाई, धूप की चारपाई और गाजर का हलवा: 90 के दशक की एक सर्द याद",
+      "category": "journal",
+      "categoryLabel": "यादें और संस्मरण (हिंदी)",
+      "pillar": 3,
+      "publishDate": "2026-12-14",
+      "lastmod": "2026-12-14",
+      "priority": "0.9",
+      "description": "90 के दशक के बचपन की एक सच्ची और मीठी सर्द याद—सफ़ेद सूती खोल वाली भारी रज़ाई, आँगन की धूप में बिछी लकड़ी की चारपाई, मूँगफली, बिजली गुल होना और लकड़ी की चौकी पर गरमागरम गाजर का हलवा। लेखिका: गुरदीप सिधू (Gurdeep Sidhu)।",
+      "heroImage": "images/nineties_winter_courtyard_hero.jpg",
+      "readTime": "10 min read",
+      "relatedArticles": [
+        "article-sunday-samosa-memory-hi.html",
+        "article-slow-morning-ritual-hi.html"
+      ],
+      "indexable": true
+    },
+    {
+      "id": "article-90s-winter-childhood-memories",
+      "file": "article-90s-winter-childhood-memories.html",
+      "url": "https://gurdeepsidhu.github.io/sidhu-s-views/article-90s-winter-childhood-memories.html",
+      "title": "White Razais, Sunlit Cots & Gajar ka Halwa: A 90s Childhood Winter",
+      "category": "journal",
+      "categoryLabel": "Journal & Nostalgia",
+      "pillar": 3,
+      "publishDate": "2026-12-14",
+      "lastmod": "2026-12-14",
+      "priority": "0.9",
+      "description": "A warm, R.K. Narayan-style 1990s Indian winter childhood memoir by Gurdeep Sidhu: crisp white cotton razai covers, wooden cots in the sun, roasted peanuts, power cuts, and gajar ka halwa served on wooden chaukis.",
+      "heroImage": "images/nineties_winter_courtyard_hero.jpg",
+      "readTime": "10 min read",
+      "relatedArticles": [
+        "article-sunday-samosa-memory.html",
+        "article-slow-morning-ritual.html"
+      ],
+      "indexable": true
+    },
+    {
       "id": "article-winter-slow-self-care-busy-women-hi",
       "file": "article-winter-slow-self-care-busy-women-hi.html",
       "url": "https://gurdeepsidhu.github.io/sidhu-s-views/article-winter-slow-self-care-busy-women-hi.html",
