@@ -42,6 +42,7 @@ Sidhu's Views is an aesthetic, personal online magazine exploring slow living, b
 - Always include the top navigation bar toggle (`[ 🇮🇳 हिंदी में पढ़ें ]` on English / `[ 🇬🇧 Read in English ]` on Hindi) and the in-header bilingual badge pill.
 - Always maintain bidirectional `hreflang` tags (`en`, `hi`, `x-default`) and self-referencing canonical tags.
 - Always provide dual action buttons (`Read in English` + `🇮🇳 हिंदी में पढ़ें`) on `explore.html`, `index.html`, and `journal.html`.
+- Always include the Google Analytics 4 (`gtag.js`) tag (`G-GWWC8ZSETM`) immediately after `<head>` in every new HTML page.
 - Register all new articles in `articles.json` and run `python publish.py --validate` and `python publish.py --build`.
 
 ### 6. Social Media Syndication & Audience Outreach Standard
