@@ -9,8 +9,9 @@
   - Verbs in Hindi: स्त्रीलिंग क्रियाएं (उदा: "कोशिश कर रही थी", "बालकनी में ले आई", "बैठी थी")।
   - Byline & Author Card Standard: **`लेखिका: गुरदीप सिधू (Gurdeep Sidhu)`** for seamless brand recognition and SEO.
 
-## 2. Signature Literary Style: The R.K. Narayan Observational Humour
-All articles on Sidhu's Views must embody the warm, gentle, Malgudi-style storytelling of R.K. Narayan:
+## 2. Signature Literary Style & Strict Confidentiality of Internal References
+All articles on Sidhu's Views must embody warm, gentle observational humour (inspired *strictly internally* by classic R.K. Narayan storytelling):
+- **CRITICAL NON-DISCLOSURE RULE**: **NEVER** mention `"R.K. Narayan"`, `"Malgudi"`, `"Malgudi Days"`, `"आर.के. नारायण"`, `"मालगुडी"`, or any private discussion/style reference from Gurdeep in ANY public article body, heading, callout box, card, tag, SEO meta tag, keyword, or JSON-LD. Use the tone invisibly; never expose internal references or private conversations on the website.
 - **Gentle Wit**: Humour that makes readers smile without even trying ("saying things so people can't control their smile").
 - **Relatable Indian Realities**: Indian domestic nuances (drying racks as octopuses, moms saving Amazon boxes like gold/FDs, broken buckets, gully cricket, samosas, dhabas, chai rituals, neighbors, pigeons acting like retired municipal commissioners).
 - **Honest Budgets**: Real market prices (weekly Sunday bazaars, highway nurseries, local carpenters, kirana stores), never synthetic commercial promotion.

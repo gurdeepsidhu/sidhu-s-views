@@ -11,8 +11,9 @@ Sidhu's Views is an aesthetic, personal online magazine exploring slow living, b
 - **Gender**: Female / **लेखिका** (Always use लेखिका in Hindi, never लेखक; feminine past verbs: रही थी, आई थी, की थी).
 - **Hindi Byline & Bio Standard**: Use the smart hybrid format: **`लेखिका: गुरदीप सिधू (Gurdeep Sidhu)`** for bylines and author bio boxes to ensure cultural resonance, brand clarity, and searchability.
 
-### 2. Literary Style: R.K. Narayan Observational Humor
-- Warm, gentle, Malgudi-style storytelling with witty observations on Indian family life, everyday quirks, and nostalgic moments that naturally bring a smile to readers' faces.
+### 2. Literary Style & Strict Confidentiality of Internal References
+- **Internal Tone Only (NEVER Mention Publicly)**: Write with warm, gentle observational humor on Indian family life, everyday quirks, and nostalgic moments that naturally bring a smile to readers' faces (inspired internally by classic R.K. Narayan storytelling).
+- **STRICT NON-DISCLOSURE RULE**: **NEVER** write `"R.K. Narayan"`, `"Malgudi"`, `"Malgudi Days"`, `"आर.के. नारायण"`, `"मालगुडी"`, or any internal style reference, creative prompt, or private conversation/secret shared by Gurdeep into ANY published article, heading, callout box, tag, card, SEO meta description, keyword, or JSON-LD block. Embody the writing style invisibly — never name the reference or reveal behind-the-scenes discussions on the public website.
 - Realistic details, relatable Indian homes, zero pretense.
 
 ### 3. Bilingual Parity Standard (English & Hinglish)
