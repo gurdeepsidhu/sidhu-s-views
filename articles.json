@@ -1,14 +1,14 @@
 {
-  "siteUrl": "https://gurdeepsidhu.github.io/sidhu-s-views",
+  "siteUrl": "https://sidhusviews.com",
   "siteName": "Sidhu's Views",
   "author": {
     "name": "Gurdeep Sidhu",
-    "url": "https://gurdeepsidhu.github.io/sidhu-s-views/about.html",
+    "url": "https://sidhusviews.com/about.html",
     "email": "hellosidhusviews.com@gmail.com"
   },
   "staticPages": [
     {
-      "url": "https://gurdeepsidhu.github.io/sidhu-s-views/",
+      "url": "https://sidhusviews.com/",
       "file": "index.html",
       "title": "Sidhu's Views | Life, Style, Creativity & Stories",
       "changefreq": "daily",
@@ -17,7 +17,7 @@
       "indexable": true
     },
     {
-      "url": "https://gurdeepsidhu.github.io/sidhu-s-views/explore.html",
+      "url": "https://sidhusviews.com/explore.html",
       "file": "explore.html",
       "title": "Explore Stories & Discoveries | Sidhu's Views",
       "changefreq": "weekly",
@@ -26,7 +26,7 @@
       "indexable": true
     },
     {
-      "url": "https://gurdeepsidhu.github.io/sidhu-s-views/journal.html",
+      "url": "https://sidhusviews.com/journal.html",
       "file": "journal.html",
       "title": "Journal & Personal Stories | Sidhu's Views",
       "changefreq": "weekly",
@@ -35,7 +35,7 @@
       "indexable": true
     },
     {
-      "url": "https://gurdeepsidhu.github.io/sidhu-s-views/about.html",
+      "url": "https://sidhusviews.com/about.html",
       "file": "about.html",
       "title": "About Gurdeep Sidhu | Sidhu's Views",
       "changefreq": "monthly",
@@ -44,7 +44,7 @@
       "indexable": true
     },
     {
-      "url": "https://gurdeepsidhu.github.io/sidhu-s-views/creative-writing.html",
+      "url": "https://sidhusviews.com/creative-writing.html",
       "file": "creative-writing.html",
       "title": "Creative Writing: Poetry, Stories & Reflections | Sidhu's Views",
       "changefreq": "weekly",
@@ -53,7 +53,7 @@
       "indexable": true
     },
     {
-      "url": "https://gurdeepsidhu.github.io/sidhu-s-views/creative-writing-hindi-poetry.html",
+      "url": "https://sidhusviews.com/creative-writing-hindi-poetry.html",
       "file": "creative-writing-hindi-poetry.html",
       "title": "हिंदी कविता संग्रह (Hindi Poetry) | Sidhu's Views",
       "changefreq": "weekly",
@@ -62,7 +62,7 @@
       "indexable": true
     },
     {
-      "url": "https://gurdeepsidhu.github.io/sidhu-s-views/poem-shilpkar-aur-pashan.html",
+      "url": "https://sidhusviews.com/poem-shilpkar-aur-pashan.html",
       "file": "poem-shilpkar-aur-pashan.html",
       "title": "शिल्पकार और पाषाण — गुरदीप सिधू की एक मर्मस्पर्शी हिंदी कविता | Sidhu's Views",
       "changefreq": "monthly",
@@ -75,7 +75,7 @@
     {
       "id": "article-90s-winter-childhood-memories-hi",
       "file": "article-90s-winter-childhood-memories-hi.html",
-      "url": "https://gurdeepsidhu.github.io/sidhu-s-views/article-90s-winter-childhood-memories-hi.html",
+      "url": "https://sidhusviews.com/article-90s-winter-childhood-memories-hi.html",
       "title": "सफ़ेद रज़ाई, धूप की चारपाई और गाजर का हलवा: 90 के दशक की एक सर्द याद",
       "category": "journal",
       "categoryLabel": "यादें और संस्मरण (हिंदी)",
@@ -95,7 +95,7 @@
     {
       "id": "article-90s-winter-childhood-memories",
       "file": "article-90s-winter-childhood-memories.html",
-      "url": "https://gurdeepsidhu.github.io/sidhu-s-views/article-90s-winter-childhood-memories.html",
+      "url": "https://sidhusviews.com/article-90s-winter-childhood-memories.html",
       "title": "White Razais, Sunlit Cots & Gajar ka Halwa: A 90s Childhood Winter",
       "category": "journal",
       "categoryLabel": "Journal & Nostalgia",
@@ -115,7 +115,7 @@
     {
       "id": "article-winter-slow-self-care-busy-women-hi",
       "file": "article-winter-slow-self-care-busy-women-hi.html",
-      "url": "https://gurdeepsidhu.github.io/sidhu-s-views/article-winter-slow-self-care-busy-women-hi.html",
+      "url": "https://sidhusviews.com/article-winter-slow-self-care-busy-women-hi.html",
       "title": "सर्दियों की नरम धूप और हमारा अपना ख्याल",
       "category": "lifestyle",
       "categoryLabel": "धीमा जीवन और सलीका (हिंदी)",
@@ -135,7 +135,7 @@
     {
       "id": "article-winter-slow-self-care-busy-women",
       "file": "article-winter-slow-self-care-busy-women.html",
-      "url": "https://gurdeepsidhu.github.io/sidhu-s-views/article-winter-slow-self-care-busy-women.html",
+      "url": "https://sidhusviews.com/article-winter-slow-self-care-busy-women.html",
       "title": "Winter Self-Care for Busy Women: Realistic Habits, Kitchen Glow & Wholesome Nutrition",
       "category": "lifestyle",
       "categoryLabel": "Slow Living & Habits",
@@ -155,7 +155,7 @@
     {
       "id": "article-modern-vs-traditional-indian-home-hi",
       "file": "article-modern-vs-traditional-indian-home-hi.html",
-      "url": "https://gurdeepsidhu.github.io/sidhu-s-views/article-modern-vs-traditional-indian-home-hi.html",
+      "url": "https://sidhusviews.com/article-modern-vs-traditional-indian-home-hi.html",
       "title": "एक परफेक्ट मकान से खूबसूरत घर तक",
       "category": "decor",
       "categoryLabel": "Home & Decor (हिंदी)",
@@ -175,7 +175,7 @@
     {
       "id": "article-modern-vs-traditional-indian-home",
       "file": "article-modern-vs-traditional-indian-home.html",
-      "url": "https://gurdeepsidhu.github.io/sidhu-s-views/article-modern-vs-traditional-indian-home.html",
+      "url": "https://sidhusviews.com/article-modern-vs-traditional-indian-home.html",
       "title": "The Soulful Indian Home: Practical Decor Ideas, Handcrafted Warmth & Zero-Waste Charm",
       "category": "decor",
       "categoryLabel": "Home & Decor",
@@ -195,7 +195,7 @@
     {
       "id": "article-cozy-winter-home-decor-hi",
       "file": "article-cozy-winter-home-decor-hi.html",
-      "url": "https://gurdeepsidhu.github.io/sidhu-s-views/article-cozy-winter-home-decor-hi.html",
+      "url": "https://sidhusviews.com/article-cozy-winter-home-decor-hi.html",
       "title": "सर्दियों में घर को बनाएं कोजी और खूबसूरत: ₹2,000 के अंदर आसान विंटर होम डेकोर टिप्स",
       "category": "decor",
       "categoryLabel": "Home & Decor (हिंदी)",
@@ -215,7 +215,7 @@
     {
       "id": "article-cozy-winter-home-decor",
       "file": "article-cozy-winter-home-decor.html",
-      "url": "https://gurdeepsidhu.github.io/sidhu-s-views/article-cozy-winter-home-decor.html",
+      "url": "https://sidhusviews.com/article-cozy-winter-home-decor.html",
       "title": "Cozy Winter Home Decor on a Budget: Indian Living Room Styling Under ₹2,000",
       "category": "decor",
       "categoryLabel": "Home & Decor",
@@ -235,7 +235,7 @@
     {
       "id": "article-udaipur-budget-travel-guide-hi",
       "file": "article-udaipur-budget-travel-guide-hi.html",
-      "url": "https://gurdeepsidhu.github.io/sidhu-s-views/article-udaipur-budget-travel-guide-hi.html",
+      "url": "https://sidhusviews.com/article-udaipur-budget-travel-guide-hi.html",
       "title": "कम बजट में उदयपुर की शानदार यात्रा: 3 दिन का पूरा प्लान, क्या देखें, क्या खरीदें और लजीज खाना",
       "category": "travel",
       "categoryLabel": "यात्रा और डायरी (हिंदी)",
@@ -255,7 +255,7 @@
     {
       "id": "article-udaipur-budget-travel-guide",
       "file": "article-udaipur-budget-travel-guide.html",
-      "url": "https://gurdeepsidhu.github.io/sidhu-s-views/article-udaipur-budget-travel-guide.html",
+      "url": "https://sidhusviews.com/article-udaipur-budget-travel-guide.html",
       "title": "Udaipur on a Budget: The Realistic 3-Day Travel Guide to Lakes, Palaces & Hidden Alleys",
       "category": "travel",
       "categoryLabel": "Travel & Escapes",
@@ -275,7 +275,7 @@
     {
       "id": "article-crochet-daisy-granny-square-hi",
       "file": "article-crochet-daisy-granny-square-hi.html",
-      "url": "https://gurdeepsidhu.github.io/sidhu-s-views/article-crochet-daisy-granny-square-hi.html",
+      "url": "https://sidhusviews.com/article-crochet-daisy-granny-square-hi.html",
       "title": "3D डेज़ी क्रोशिया ग्रैनी स्क्वायर कैसे बनाएं: स्टेप-बाय-स्टेप गाइड और पैटर्न",
       "category": "crafts",
       "categoryLabel": "Handmade & Crafts (हिंदी)",
@@ -295,7 +295,7 @@
     {
       "id": "article-crochet-daisy-granny-square",
       "file": "article-crochet-daisy-granny-square.html",
-      "url": "https://gurdeepsidhu.github.io/sidhu-s-views/article-crochet-daisy-granny-square.html",
+      "url": "https://sidhusviews.com/article-crochet-daisy-granny-square.html",
       "title": "How to Crochet a 3D Daisy Granny Square: Step-by-Step Tutorial & Pattern",
       "category": "crafts",
       "categoryLabel": "Handmade & Crafts",
@@ -315,7 +315,7 @@
     {
       "id": "article-effortless-festive-wardrobe-hi",
       "file": "article-effortless-festive-wardrobe-hi.html",
-      "url": "https://gurdeepsidhu.github.io/sidhu-s-views/article-effortless-festive-wardrobe-hi.html",
+      "url": "https://sidhusviews.com/article-effortless-festive-wardrobe-hi.html",
       "title": "दिवाली स्टाइलिंग गाइड: बिना नए कपड़े खरीदे पाएं खूबसूरत फेस्टिव लुक",
       "category": "lifestyle",
       "categoryLabel": "धीमा जीवन और सलीका (हिंदी)",
@@ -335,7 +335,7 @@
     {
       "id": "article-effortless-festive-wardrobe",
       "file": "article-effortless-festive-wardrobe.html",
-      "url": "https://gurdeepsidhu.github.io/sidhu-s-views/article-effortless-festive-wardrobe.html",
+      "url": "https://sidhusviews.com/article-effortless-festive-wardrobe.html",
       "title": "Diwali Styling Guide: How to Look Festive & Elegant Without Buying New Clothes",
       "category": "lifestyle",
       "categoryLabel": "Slow Living & Habits",
@@ -355,7 +355,7 @@
     {
       "id": "article-budget-balcony-chai-corner-hi",
       "file": "article-budget-balcony-chai-corner-hi.html",
-      "url": "https://gurdeepsidhu.github.io/sidhu-s-views/article-budget-balcony-chai-corner-hi.html",
+      "url": "https://sidhusviews.com/article-budget-balcony-chai-corner-hi.html",
       "title": "The Balcony Chai Corner: ₹1,500 में कैसे बनाया मैंने अपना 4x6 का Cozy Tea Haven",
       "category": "decor",
       "categoryLabel": "Home & Decor (हिंदी)",
@@ -375,7 +375,7 @@
     {
       "id": "article-budget-balcony-chai-corner",
       "file": "article-budget-balcony-chai-corner.html",
-      "url": "https://gurdeepsidhu.github.io/sidhu-s-views/article-budget-balcony-chai-corner.html",
+      "url": "https://sidhusviews.com/article-budget-balcony-chai-corner.html",
       "title": "The Balcony Chai Corner: Reclaiming Your 4x6 Sanctuary for Under ₹1,500",
       "category": "decor",
       "categoryLabel": "Home & Decor",
@@ -395,7 +395,7 @@
     {
       "id": "article-highway-dhaba",
       "file": "article-highway-dhaba.html",
-      "url": "https://gurdeepsidhu.github.io/sidhu-s-views/article-highway-dhaba.html",
+      "url": "https://sidhusviews.com/article-highway-dhaba.html",
       "title": "Notes from a Highway Dhaba: Tea, Parathas & Life on the Open Road",
       "category": "travel",
       "categoryLabel": "Travel & Escapes",
@@ -416,7 +416,7 @@
     {
       "id": "article-handmade-yarn-coasters",
       "file": "article-handmade-yarn-coasters.html",
-      "url": "https://gurdeepsidhu.github.io/sidhu-s-views/article-handmade-yarn-coasters.html",
+      "url": "https://sidhusviews.com/article-handmade-yarn-coasters.html",
       "title": "How to Crochet an Easy Square Coaster: Beginner Step-by-Step Guide",
       "category": "crafts",
       "categoryLabel": "Handmade & Crafts",
@@ -437,7 +437,7 @@
     {
       "id": "article-beginners-guide-crochet",
       "file": "article-beginners-guide-crochet.html",
-      "url": "https://gurdeepsidhu.github.io/sidhu-s-views/article-beginners-guide-crochet.html",
+      "url": "https://sidhusviews.com/article-beginners-guide-crochet.html",
       "title": "The Beginner's Guide to Cozy Crochet: Stitches, Yarns & Easy First Projects",
       "category": "crafts",
       "categoryLabel": "Handmade & Crafts",
@@ -457,7 +457,7 @@
     {
       "id": "article-budget-room-decor",
       "file": "article-budget-room-decor.html",
-      "url": "https://gurdeepsidhu.github.io/sidhu-s-views/article-budget-room-decor.html",
+      "url": "https://sidhusviews.com/article-budget-room-decor.html",
       "title": "How to Make Your Room Look Aesthetic on a Budget (Under Rs 5000)",
       "category": "decor",
       "categoryLabel": "Home & Decor",
@@ -476,7 +476,7 @@
     {
       "id": "article-reading-nook-guide",
       "file": "article-reading-nook-guide.html",
-      "url": "https://gurdeepsidhu.github.io/sidhu-s-views/article-reading-nook-guide.html",
+      "url": "https://sidhusviews.com/article-reading-nook-guide.html",
       "title": "The Art of the Reading Nook: Creating a Quiet Haven at Home",
       "category": "decor",
       "categoryLabel": "Home & Decor",
@@ -496,7 +496,7 @@
     {
       "id": "article-sainj-valley",
       "file": "article-sainj-valley.html",
-      "url": "https://gurdeepsidhu.github.io/sidhu-s-views/article-sainj-valley.html",
+      "url": "https://sidhusviews.com/article-sainj-valley.html",
       "title": "Sainj Valley: The Quiet Himalayan Escape",
       "category": "travel",
       "categoryLabel": "Travel & Escapes",
@@ -516,7 +516,7 @@
     {
       "id": "article-slow-morning-ritual",
       "file": "article-slow-morning-ritual.html",
-      "url": "https://gurdeepsidhu.github.io/sidhu-s-views/article-slow-morning-ritual.html",
+      "url": "https://sidhusviews.com/article-slow-morning-ritual.html",
       "title": "The Gentle Art of a Slow Morning: Simple Stories & Peaceful Rituals",
       "category": "lifestyle",
       "categoryLabel": "Slow Living & Habits",
@@ -536,7 +536,7 @@
     {
       "id": "article-sunday-samosa-memory",
       "file": "article-sunday-samosa-memory.html",
-      "url": "https://gurdeepsidhu.github.io/sidhu-s-views/article-sunday-samosa-memory.html",
+      "url": "https://sidhusviews.com/article-sunday-samosa-memory.html",
       "title": "The Great Sunday Samosa Incident of the 90s",
       "category": "journal",
       "categoryLabel": "Journal & Nostalgia",
@@ -555,7 +555,7 @@
     {
       "id": "article-sunday-samosa-memory-hi",
       "file": "article-sunday-samosa-memory-hi.html",
-      "url": "https://gurdeepsidhu.github.io/sidhu-s-views/article-sunday-samosa-memory-hi.html",
+      "url": "https://sidhusviews.com/article-sunday-samosa-memory-hi.html",
       "title": "The Great Sunday Samosa Incident of the 90s: जब मेरे भाई ने घर में कर दिया था 'समोसा ब्लंडर'",
       "category": "journal",
       "categoryLabel": "यादें और संस्मरण (हिंदी)",
@@ -574,7 +574,7 @@
     {
       "id": "article-highway-dhaba-hi",
       "file": "article-highway-dhaba-hi.html",
-      "url": "https://gurdeepsidhu.github.io/sidhu-s-views/article-highway-dhaba-hi.html",
+      "url": "https://sidhusviews.com/article-highway-dhaba-hi.html",
       "title": "हाईवे ढाबे के कुछ पन्ने: कड़क चाय, गरमा-गरम परांठे और खुली सड़क का सुकून",
       "category": "travel",
       "categoryLabel": "यात्रा और डायरी (हिंदी)",
@@ -594,7 +594,7 @@
     {
       "id": "article-budget-room-decor-hi",
       "file": "article-budget-room-decor-hi.html",
-      "url": "https://gurdeepsidhu.github.io/sidhu-s-views/article-budget-room-decor-hi.html",
+      "url": "https://sidhusviews.com/article-budget-room-decor-hi.html",
       "title": "कम बजट में कमरे को खूबसूरत और सलीकेदार (Aesthetic) कैसे बनाएं (₹5,000 से कम में)",
       "category": "decor",
       "categoryLabel": "Home & Decor (हिंदी)",
@@ -613,7 +613,7 @@
     {
       "id": "article-slow-morning-ritual-hi",
       "file": "article-slow-morning-ritual-hi.html",
-      "url": "https://gurdeepsidhu.github.io/sidhu-s-views/article-slow-morning-ritual-hi.html",
+      "url": "https://sidhusviews.com/article-slow-morning-ritual-hi.html",
       "title": "धीमी सुबह का कोमल जादू: 30 शांत और सुकून भरे मिनट कैसे पूरे दिन को खुशहाल बना सकते हैं",
       "category": "lifestyle",
       "categoryLabel": "धीमा जीवन और सलीका (हिंदी)",
@@ -633,7 +633,7 @@
     {
       "id": "article-sainj-valley-hi",
       "file": "article-sainj-valley-hi.html",
-      "url": "https://gurdeepsidhu.github.io/sidhu-s-views/article-sainj-valley-hi.html",
+      "url": "https://sidhusviews.com/article-sainj-valley-hi.html",
       "title": "सेंज वैली और शांघड़: हिमालय का वह शांत कोना जहां वक्त ठहर जाता है",
       "category": "travel",
       "categoryLabel": "यात्रा और डायरी (हिंदी)",
@@ -653,7 +653,7 @@
     {
       "id": "article-reading-nook-guide-hi",
       "file": "article-reading-nook-guide-hi.html",
-      "url": "https://gurdeepsidhu.github.io/sidhu-s-views/article-reading-nook-guide-hi.html",
+      "url": "https://sidhusviews.com/article-reading-nook-guide-hi.html",
       "title": "The Art of the Reading Nook: घर में सुकून और किताबों का कोना संवारने की कला",
       "category": "decor",
       "categoryLabel": "Home & Decor (हिंदी)",
@@ -673,7 +673,7 @@
     {
       "id": "article-beginners-guide-crochet-hi",
       "file": "article-beginners-guide-crochet-hi.html",
-      "url": "https://gurdeepsidhu.github.io/sidhu-s-views/article-beginners-guide-crochet-hi.html",
+      "url": "https://sidhusviews.com/article-beginners-guide-crochet-hi.html",
       "title": "शुरुआती लोगों के लिए क्रोशिया (Crochet) गाइड: बुनियादी टांके, धागे का चुनाव और आसान प्रोजेक्ट्स",
       "category": "crafts",
       "categoryLabel": "Handmade & Crafts (हिंदी)",
@@ -693,7 +693,7 @@
     {
       "id": "article-handmade-yarn-coasters-hi",
       "file": "article-handmade-yarn-coasters-hi.html",
-      "url": "https://gurdeepsidhu.github.io/sidhu-s-views/article-handmade-yarn-coasters-hi.html",
+      "url": "https://sidhusviews.com/article-handmade-yarn-coasters-hi.html",
       "title": "हाथ से आसान चौकोर क्रोशिया कोस्टर कैसे बनाएं: शुरुआती लोगों के लिए स्टेप-बाय-स्टेप गाइड",
       "category": "crafts",
       "categoryLabel": "Handmade & Crafts (हिंदी)",
