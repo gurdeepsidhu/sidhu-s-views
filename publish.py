@@ -17,6 +17,7 @@ import sys
 import json
 import re
 import xml.etree.ElementTree as ET
+from xml.sax.saxutils import escape as xml_escape
 from datetime import datetime
 import urllib.request
 import urllib.error
@@ -262,14 +263,19 @@ def update_rss(data):
         except Exception:
             pub_date_str = "Wed, 30 Sep 2026 12:00:00 GMT"
 
+        title_xml = xml_escape(art["title"])
+        url_xml = xml_escape(art["url"])
+        desc_xml = xml_escape(art.get("description", ""))
+        img_attr = xml_escape(img_url, {'"': "&quot;"})
+
         item = f"""    <item>
-      <title>{art['title']}</title>
-      <link>{art['url']}</link>
-      <description>{art.get('description', '')}</description>
+      <title>{title_xml}</title>
+      <link>{url_xml}</link>
+      <description>{desc_xml}</description>
       <pubDate>{pub_date_str}</pubDate>
-      <guid>{art['url']}</guid>
-      <media:content url="{img_url}" medium="image" />
-      <enclosure url="{img_url}" length="500000" type="image/jpeg" />
+      <guid>{url_xml}</guid>
+      <media:content url="{img_attr}" medium="image" />
+      <enclosure url="{img_attr}" length="500000" type="image/jpeg" />
     </item>"""
         items_xml.append(item)
 
