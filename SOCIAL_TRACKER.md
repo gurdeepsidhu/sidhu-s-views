@@ -1,13 +1,14 @@
 # SOCIAL_TRACKER.md — Sidhu's Views Social Media & Syndication Tracker
 
-Last Updated: December 14, 2026
+Last Updated: December 16, 2026
 
 This tracker records every post, story, thread, and pin shared across all external platforms:
 - **Medium**: [`@gurdeepsidhu171`](https://medium.com/@gurdeepsidhu171)
 - **Substack**: [`sidhusviews.substack.com`](https://sidhusviews.substack.com)
-- **Reddit**: [`u/Successful_Offer_230`](https://www.reddit.com/user/Successful_Offer_230/) (Connected to `sidhusviews` Gmail; formerly `u/Ok_Fold_613`)
+- **Reddit**: [`u/Background_Step_2582`](https://www.reddit.com/user/Background_Step_2582/) (Active; previously `u/Successful_Offer_230` / `u/Ok_Fold_613`)
 - **Threads**: [`@gurdeep.6303`](https://www.threads.com/@gurdeep.6303) (also `@gurdeepsidhu171`)
 - **Pinterest**: [`gurdeepsidhu171`](https://in.pinterest.com/gurdeepsidhu171/)
+- **Quora**: [`Gurdeep Sidhu`](https://www.quora.com/profile/Gurdeep-Sidhu-8)
 
 Whenever an article is published or shared, this file is updated immediately.
 
@@ -15,11 +16,11 @@ Whenever an article is published or shared, this file is updated immediately.
 
 ## 📌 Master Article Syndication Status
 
-| # | Article Slug & Title | Category | Medium (`@gurdeepsidhu171`) | Reddit (`u/Successful_Offer_230`) | Threads | Pinterest RSS (`gurdeepsidhu171`) |
+| # | Article Slug & Title | Category | Medium (`@gurdeepsidhu171`) | Reddit (`u/Background_Step_2582`) | Threads | Pinterest RSS (`gurdeepsidhu171`) |
 | :- | :--- | :--- | :---: | :---: | :---: | :---: |
-| 1 | **3D Daisy Granny Square** (`article-crochet-daisy-granny-square.html`) | Crafts | ✅ Posted (Nov 11) | ⏳ Next (`r/crochet`) | ⏳ Pending | 🔄 Auto-Syncing (rss.xml) |
+| 1 | **3D Daisy Granny Square** (`article-crochet-daisy-granny-square.html`) | Crafts | ✅ Posted (Nov 11) | ⏳ Next (`r/crochet`) | ⏳ Pending | ✅ **Pinned (Dec 16)** &amp; RSS |
 | 2 | **Diwali / Festive Wardrobe** (`article-effortless-festive-wardrobe.html`) | Lifestyle | ⏳ Pending | ⏳ Pending | ⏳ Pending | 🔄 Auto-Syncing (rss.xml) |
-| 3 | **Balcony Chai Corner** (`article-budget-balcony-chai-corner.html`) | Decor | ⏳ Pending | ⏳ Next (`r/IndianHomeDecor`) | ⏳ Pending | 🔄 Auto-Syncing (rss.xml) |
+| 3 | **Balcony Chai Corner** (`article-budget-balcony-chai-corner.html`) | Decor | ⏳ Pending | ⏳ Next (`r/IndianHomeDecor`) | ⏳ Pending | ✅ **Pinned (Dec 16)** &amp; RSS |
 | 4 | **Notes from a Highway Dhaba** (`article-highway-dhaba.html`) | Travel | ⏳ Pending | ⏳ Pending | ⏳ Pending | 🔄 Auto-Syncing (rss.xml) |
 | 5 | **Handmade Yarn Coasters** (`article-handmade-yarn-coasters.html`) | Crafts | ✅ Posted (Sep 30) | ⏳ Pending | ⏳ Pending | 🔄 Auto-Syncing (rss.xml) |
 | 6 | **Beginner's Guide to Crochet** (`article-beginners-guide-crochet.html`) | Crafts | ⏳ Pending | ⏳ Pending | ⏳ Pending | 🔄 Auto-Syncing (rss.xml) |
@@ -27,7 +28,7 @@ Whenever an article is published or shared, this file is updated immediately.
 | 8 | **The Art of the Reading Nook** (`article-reading-nook-guide.html`) | Lifestyle | ⏳ Pending | ⏳ Pending | ⏳ Pending | 🔄 Auto-Syncing (rss.xml) |
 | 9 | **Sainj Valley Escape** (`article-sainj-valley.html`) | Travel | ✅ Posted (Sep 30) | ⏳ Pending | ⏳ Pending | 🔄 Auto-Syncing (rss.xml) |
 | 10 | **The Gentle Art of a Slow Morning** (`article-slow-morning-ritual.html`) | Lifestyle | ✅ Posted (Sep 30) | ⏳ Pending | ⏳ Pending | 🔄 Auto-Syncing (rss.xml) |
-| 11 | **The Great Sunday Samosa Incident** (`article-sunday-samosa-memory.html`) | Travel / Nostalgia | ✅ EN (Sep 30) &amp; **HI (Nov 16)** | ✅ **Posted on r/Hindi (Nov 16)** | ✅ **EN (Nov 11) &amp; HI (Nov 16)** | 🔄 Auto-Syncing (rss.xml) |
+| 11 | **The Great Sunday Samosa Incident** (`article-sunday-samosa-memory.html`) | Travel / Nostalgia | ✅ EN (Sep 30) &amp; **HI (Nov 16)** | ✅ **Posted on r/Hindi (Nov 16)** | ✅ **EN (Nov 11) &amp; HI (Nov 16)** | ✅ **Pinned (Dec 16)** &amp; RSS |
 | 12 | **Udaipur on a Budget** (`article-udaipur-budget-travel-guide.html`) | Travel | ✅ Published (Nov 12) | ⏳ Queued (`r/travelindia`) | ⏳ Posting Now | 🔄 Auto-Syncing (rss.xml) |
 | 13 | **Cozy Winter Home Styling Under ₹2,000** (`article-cozy-winter-home-decor.html`) | Decor | ⏳ Queued Import | ⏳ Queued (`r/IndianHomeDecor`) | ⏳ Queued | 🔄 Auto-Syncing (rss.xml) |
 | 14 | **एक परफेक्ट मकान से खूबसूरत घर तक / The Soulful Indian Home** (`article-modern-vs-traditional-indian-home-hi.html` & `article-modern-vs-traditional-indian-home.html`) | Decor | ⏳ Queued Import | ⏳ Queued (`r/IndianHomeDecor` / `r/indiasocial`) | ⏳ Queued | 🔄 Auto-Syncing (rss.xml) |
@@ -37,6 +38,17 @@ Whenever an article is published or shared, this file is updated immediately.
 ---
 
 ## 📅 Chronological Activity Log
+
+### 16 December 2026
+1. **Google Analytics 4 (GA4)**:
+   - ✅ Installed `G-GWWC8ZSETM` across all 39 public pages and verified live real-time traffic tracking.
+2. **Quora (`Gurdeep Sidhu`)**:
+   - ✅ Answered: [*How do I crochet a daisy granny square for beginners? Why do my crochet popcorn petals curl backwards?*](https://www.quora.com/How-do-I-crochet-a-daisy-granny-square-for-beginners-Why-do-my-crochet-popcorn-petals-curl-backwards/answer/Gurdeep-Sidhu-8) linking to `article-crochet-daisy-granny-square.html`.
+   - ✅ Answered: [*What’s a moment from your childhood that still feels like it happened yesterday?*](https://www.quora.com/What-s-a-moment-from-your-childhood-that-still-feels-like-it-happened-yesterday/answer/Gurdeep-Sidhu-8) linking to `article-sunday-samosa-memory.html`.
+   - ✅ Answered: [*How do I decorate my apartment's balcony?*](https://www.quora.com/How-do-I-decorate-my-apartments-balcony/answer/Gurdeep-Sidhu-8) linking to `article-budget-balcony-chai-corner.html`.
+3. **Pinterest (`gurdeepsidhu171`)**:
+   - ✅ Published manual Pins for *Balcony Chai Corner Under ₹1,500* (`balcony_chai_hero.jpg`), *3D Daisy Granny Square* (`daisy_square_hero.jpg`), and *The Great Sunday Samosa Incident of the 90s* (`journal_samosa_hero.jpg`).
+   - ✅ Organized profile into 3 clean public boards (`Budget Indian Home Decor` [6 Pins], `Crochet Patterns & Granny Squares` [3 Pins], `Slow Living & Indian Travel Stories` [4 Pins]); deleted 2 empty 0-pin boards (`Handmade & Crafts`, `🧶 Crochet Pattern`); set 50 older/non-blog boards (including `Sidhusviews` & `decor ideas`) to Secret with zero pins deleted.
 
 ### 14 December 2026
 1. **Website Publication (Pillar 3 — Journal & Nostalgia)**:
@@ -106,7 +118,7 @@ Whenever an article is published or shared, this file is updated immediately.
 3. **Threads**:
    - ✅ Published on **Threads**: 90s Sunday Samosa nostalgic hook with photo and website link to `article-sunday-samosa-memory-hi.html`.
 4. **Pinterest**:
-   - 🔄 Website RSS feed `https://gurdeepsidhu.github.io/sidhu-s-views/rss.xml` connected for automated pin creation.
+   - 🔄 Website RSS feed `https://sidhusviews.com/rss.xml` (migrated from `https://gurdeepsidhu.github.io/sidhu-s-views/rss.xml`) connected for automated pin creation.
 
 ### 30 September 2026
 1. **Medium (`@gurdeepsidhu171`)**:

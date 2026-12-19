@@ -7,9 +7,9 @@ Sidhu's Views is an aesthetic, personal online magazine exploring slow living, b
 
 ### 1. Author Identity
 - **Author**: Gurdeep Sidhu
-- **Hindi Spelling**: **गुरदीप सिधू** (बड़ी 'ू' की मात्रा, बिना किसी आधे 'द' के).
+- **Hindi Spelling**: **गुरदीप सिद्धू** (बड़ी 'ू' की मात्रा और 'द' के नीचे 'ध' — `सिद्धू`).
 - **Gender**: Female / **लेखिका** (Always use लेखिका in Hindi, never लेखक; feminine past verbs: रही थी, आई थी, की थी).
-- **Hindi Byline & Bio Standard**: Use the smart hybrid format: **`लेखिका: गुरदीप सिधू (Gurdeep Sidhu)`** for bylines and author bio boxes to ensure cultural resonance, brand clarity, and searchability.
+- **Hindi Byline & Bio Standard**: Use the smart hybrid format: **`लेखिका: गुरदीप सिद्धू (Gurdeep Sidhu)`** for bylines and author bio boxes to ensure cultural resonance, brand clarity, and searchability.
 
 ### 2. Literary Style & Strict Confidentiality of Internal References
 - **Internal Tone Only (NEVER Mention Publicly)**: Write with warm, gentle observational humor on Indian family life, everyday quirks, and nostalgic moments that naturally bring a smile to readers' faces (inspired internally by classic R.K. Narayan storytelling).
@@ -48,9 +48,10 @@ Sidhu's Views is an aesthetic, personal online magazine exploring slow living, b
 ### 6. Social Media Syndication & Audience Outreach Standard
 - **Central Record (`SOCIAL_TRACKER.md`)**: Maintain `SOCIAL_TRACKER.md` as the single source of truth for all external posts across:
   - **Medium**: `@gurdeepsidhu171` (`https://medium.com/@gurdeepsidhu171`)
-  - **Reddit**: `u/Successful_Offer_230` (`https://www.reddit.com/user/Successful_Offer_230/`) (Connected to `sidhusviews` Gmail; formerly `u/Ok_Fold_613`)
+  - **Reddit**: `u/Background_Step_2582` (`https://www.reddit.com/user/Background_Step_2582/`) (Active; previously `u/Successful_Offer_230` / `u/Ok_Fold_613`)
   - **Threads**: `@gurdeep.6303` (`https://www.threads.com/@gurdeep.6303`) (also `@gurdeepsidhu171`)
   - **Pinterest**: `gurdeepsidhu171` (`https://in.pinterest.com/gurdeepsidhu171/`)
+  - **Quora**: `Gurdeep Sidhu` (`https://www.quora.com/profile/Gurdeep-Sidhu-8`)
 - Whenever the user asks what has been posted, consult `SOCIAL_TRACKER.md` and report the exact status and links.
 - **Mandatory Post-Publication Reminder**: After writing and publishing ANY new article or topic on the website, ALWAYS actively remind Gurdeep to share it on social media to build readership. Never finish an article turn without providing ready-to-copy-paste promotional snippets tailored for:
   1. **Reddit**: Subreddit recommendation (e.g. `r/indiasocial`, `r/crochet`, `r/IndianHomeDecor`), title, text body, and comment link.
