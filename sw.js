@@ -1,10 +1,12 @@
-const CACHE_NAME = "sidhus-views-cache-v16";
+const CACHE_NAME = "sidhus-views-cache-v17";
 const urlsToCache = [
   "./",
   "index.html",
   "about.html",
   "explore.html",
   "journal.html",
+  "article-winter-styling-without-looking-bulky-hi.html",
+  "article-winter-styling-without-looking-bulky.html",
   "article-90s-winter-childhood-memories-hi.html",
   "article-90s-winter-childhood-memories.html",
   "article-winter-slow-self-care-busy-women-hi.html",

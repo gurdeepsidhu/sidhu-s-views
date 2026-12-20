@@ -3,6 +3,13 @@
 ## Project Overview
 Sidhu's Views is an aesthetic, personal online magazine exploring slow living, budget home decor, handmade crafting, and nostalgic Indian memories.
 
+## Workspace Mode Separation (Zero Confusion Rule)
+- This folder holds both **Sidhu's Views** (website/articles/social media) and **`his-obsidian-mark/`** (*खून की मुहर* novel, gitignored).
+- **Default to the active chat's topic**:
+  - In a **Sidhu's Views** chat, focus exclusively on the website, articles, SEO, and social media — do **NOT** mention or bring up the novel unless Gurdeep explicitly asks about it.
+  - In a **Novel / *खून की मुहर*** chat, apply Section 7 rules and focus exclusively on the novel — do **NOT** mix in website/article publishing reminders unless asked.
+  - If Gurdeep switches mid-chat (e.g., `"आर्टिकल:"` / `"Sidhu's Views:"` vs. `"नॉवेल:"` / `"चैप्टर लिखो"`), switch cleanly to that mode.
+
 ## Permanent Editorial & Language Settings
 
 ### 1. Author Identity

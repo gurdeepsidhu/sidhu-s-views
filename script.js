@@ -145,7 +145,7 @@ document.addEventListener('DOMContentLoaded', function() {
   const hashParam = window.location.hash.replace('#', '');
   const targetCat = catParam || hashParam;
 
-  if (targetCat && ['lifestyle', 'crafts', 'decor', 'travel', 'journal', 'stories', 'all'].includes(targetCat)) {
+  if (targetCat && ['fashion', 'lifestyle', 'crafts', 'decor', 'travel', 'journal', 'stories', 'all'].includes(targetCat)) {
     filterExplore(targetCat);
     setTimeout(function() {
       const targetSec = document.getElementById(targetCat) || document.getElementById('categoryFilters');
