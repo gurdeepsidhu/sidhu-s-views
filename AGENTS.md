@@ -52,6 +52,12 @@ Sidhu's Views is an aesthetic, personal online magazine exploring slow living, b
 - Always include the Google Analytics 4 (`gtag.js`) tag (`G-GWWC8ZSETM`) immediately after `<head>` in every new HTML page.
 - Register all new articles in `articles.json` and run `python publish.py --validate` and `python publish.py --build`.
 
+### 5b. Fashion & Style Editorial Standard (Global Audience)
+- **Not India-Only**: Sidhu's Views' `Fashion & Style` category speaks to **global and Indian readers alike** — never restrict titles, advice, or styling formulas exclusively to India (ethnic wear is a welcome *crossover*, not a limit).
+- **Research Current Trends First**: Before writing or editing any fashion/styling article, always check at least 2–3 current major fashion publications (e.g., *Who What Wear*, *ELLE*, *Harper's Bazaar*, *Vogue*, *InStyle*) so silhouettes, colors, and proportions are truly current — never recycle outdated body-fit/cropped tips.
+- **Editorial Lookbook Imagery Only**: Always include **at least 3 real, full-body styling look images** worn by models in current silhouettes — NEVER use clothing racks, bedsheets, shoes on beds, or plain flatlays.
+- **Direct Reader Share Bar**: Always include the built-in direct article share bar (`Copy Link`, `WhatsApp`, `Pinterest`, `Threads`, native mobile `Share`) on new articles so readers can share exact article links in one tap.
+
 ### 6. Social Media Syndication & Audience Outreach Standard
 - **Central Record (`SOCIAL_TRACKER.md`)**: Maintain `SOCIAL_TRACKER.md` as the single source of truth for all external posts across:
   - **Medium**: `@gurdeepsidhu171` (`https://medium.com/@gurdeepsidhu171`)
