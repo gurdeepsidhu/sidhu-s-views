@@ -1,6 +1,6 @@
 # SOCIAL_TRACKER.md — Sidhu's Views Social Media & Syndication Tracker
 
-Last Updated: December 16, 2026
+Last Updated: December 20, 2026
 
 This tracker records every post, story, thread, and pin shared across all external platforms:
 - **Medium**: [`@gurdeepsidhu171`](https://medium.com/@gurdeepsidhu171)
@@ -19,7 +19,7 @@ Whenever an article is published or shared, this file is updated immediately.
 | # | Article Slug & Title | Category | Medium (`@gurdeepsidhu171`) | Reddit (`u/Background_Step_2582`) | Threads | Pinterest RSS (`gurdeepsidhu171`) |
 | :- | :--- | :--- | :---: | :---: | :---: | :---: |
 | 1 | **3D Daisy Granny Square** (`article-crochet-daisy-granny-square.html`) | Crafts | ✅ Posted (Nov 11) | ⏳ Next (`r/crochet`) | ⏳ Pending | ✅ **Pinned (Dec 16)** &amp; RSS |
-| 2 | **Diwali / Festive Wardrobe** (`article-effortless-festive-wardrobe.html`) | Lifestyle | ⏳ Pending | ⏳ Pending | ⏳ Pending | 🔄 Auto-Syncing (rss.xml) |
+| 2 | **Diwali / Festive Wardrobe** (`article-effortless-festive-wardrobe.html`) | Fashion & Style | ⏳ Pending | ⏳ Pending | ⏳ Pending | 🔄 Auto-Syncing (rss.xml) |
 | 3 | **Balcony Chai Corner** (`article-budget-balcony-chai-corner.html`) | Decor | ⏳ Pending | ⏳ Next (`r/IndianHomeDecor`) | ⏳ Pending | ✅ **Pinned (Dec 16)** &amp; RSS |
 | 4 | **Notes from a Highway Dhaba** (`article-highway-dhaba.html`) | Travel | ⏳ Pending | ⏳ Pending | ⏳ Pending | 🔄 Auto-Syncing (rss.xml) |
 | 5 | **Handmade Yarn Coasters** (`article-handmade-yarn-coasters.html`) | Crafts | ✅ Posted (Sep 30) | ⏳ Pending | ⏳ Pending | 🔄 Auto-Syncing (rss.xml) |
@@ -34,10 +34,18 @@ Whenever an article is published or shared, this file is updated immediately.
 | 14 | **एक परफेक्ट मकान से खूबसूरत घर तक / The Soulful Indian Home** (`article-modern-vs-traditional-indian-home-hi.html` & `article-modern-vs-traditional-indian-home.html`) | Decor | ⏳ Queued Import | ⏳ Queued (`r/IndianHomeDecor` / `r/indiasocial`) | ⏳ Queued | 🔄 Auto-Syncing (rss.xml) |
 | 15 | **Winter Self-Care for Busy Women / सर्दियों की नरम धूप और हमारा अपना ख्याल** (`article-winter-slow-self-care-busy-women.html` & `article-winter-slow-self-care-busy-women-hi.html`) | Lifestyle | ✅ [Published on Medium (Nov 30)](https://medium.com/@gurdeepsidhu171/the-realistic-winter-self-care-guide-for-busy-women-5-smart-pillars-for-head-to-toe-glow-81ff6f55bcd0) | ⏳ Ready (`r/TwoXIndia` / `r/indiasocial`) | ⏳ Ready | ✅ **Pinned (Nov 30)** &amp; 🔄 Auto-Syncing (rss.xml) |
 | 16 | **White Razais, Sunlit Cots & Gajar ka Halwa / सफ़ेद रज़ाई, धूप की चारपाई और गाजर का हलवा** (`article-90s-winter-childhood-memories.html` & `article-90s-winter-childhood-memories-hi.html`) | Journal | ⏳ Ready to Import | ⏳ Ready (`r/indiasocial` / `r/Hindi`) | ⏳ Ready | 🔄 Auto-Syncing (rss.xml) |
+| 17 | **Peak Indian Winter Styling Without Looking Bulky / कड़ाके की सर्दियों में भारी-भरकम दिखे बिना सलीकेदार और खूबसूरत कैसे दिखें** (`article-winter-styling-without-looking-bulky.html` & `article-winter-styling-without-looking-bulky-hi.html`) | Fashion & Style | ⏳ Ready to Import | ⏳ Ready (`r/IndianFashionAddicts` / `r/indiasocial`) | ⏳ Ready | 🔄 Auto-Syncing (rss.xml) |
 
 ---
 
 ## 📅 Chronological Activity Log
+
+### 20 December 2026
+1. **Website Publication & New Category (`Fashion & Style` — Pillar 6)**:
+   - ✅ Launched **`Fashion & Style` (फैशन और स्टाइल)** category site-wide (`explore.html?cat=fashion`, `index.html`, `script.js`, and navbar `CATEGORIES` dropdown across all HTML pages).
+   - ✅ Moved *Diwali Styling Guide* (`article-effortless-festive-wardrobe.html` & `-hi.html`) into `Fashion & Style`.
+   - ✅ Published synchronized bilingual pair: *How to Look Put-Together in Peak Indian Winters Without Looking Bulky / कड़ाके की सर्दियों में भारी-भरकम दिखे बिना सलीकेदार और खूबसूरत कैसे दिखें* (`article-winter-styling-without-looking-bulky.html` & `article-winter-styling-without-looking-bulky-hi.html`) with 3 custom editorial images (`winter_styling_hero.jpg`, `winter_layering_flatlay.jpg`, `winter_ethnic_shawl_look.jpg`).
+   - ✅ `python publish.py --validate` & `--build` passed with 0 errors (8 static pages, 34 articles, 42 sitemap URLs). Deployed live on GitHub Pages (commit `1c68791`), verified HTTP 200.
 
 ### 16 December 2026
 1. **Google Analytics 4 (GA4)**:
