@@ -21,6 +21,7 @@ Sidhu's Views is an aesthetic, personal online magazine exploring slow living, b
 ### 2. Literary Style & Strict Confidentiality of Internal References
 - **Internal Tone Only (NEVER Mention Publicly)**: Write with warm, gentle observational humor on Indian family life, everyday quirks, and nostalgic moments that naturally bring a smile to readers' faces (inspired internally by classic R.K. Narayan storytelling).
 - **STRICT NON-DISCLOSURE RULE**: **NEVER** write `"R.K. Narayan"`, `"Malgudi"`, `"Malgudi Days"`, `"आर.के. नारायण"`, `"मालगुडी"`, or any internal style reference, creative prompt, or private conversation/secret shared by Gurdeep into ANY published article, heading, callout box, tag, card, SEO meta description, keyword, or JSON-LD block. Embody the writing style invisibly — never name the reference or reveal behind-the-scenes discussions on the public website.
+- **Never Echo Raw Chat Feedback Into Prose**: When Gurdeep corrects a tone, fit, or direction in chat (e.g., *"no one wears tight body-fit"*), apply the principle invisibly through better styling/writing — NEVER quote or paraphrase her casual chat remark directly inside the published article.
 - Realistic details, relatable Indian homes, zero pretense.
 
 ### 3. Bilingual Parity Standard (English & Hinglish)
