@@ -9,6 +9,7 @@ This tracker records every post, story, thread, and pin shared across all extern
 - **Threads**: [`@gurdeep.6303`](https://www.threads.com/@gurdeep.6303) (also `@gurdeepsidhu171`)
 - **Pinterest**: [`gurdeepsidhu171`](https://in.pinterest.com/gurdeepsidhu171/)
 - **Quora**: [`Gurdeep Sidhu`](https://www.quora.com/profile/Gurdeep-Sidhu-8)
+- **Facebook Page**: [`Sidhu's Views`](https://www.facebook.com/profile.php?id=61560412213327)
 
 Whenever an article is published or shared, this file is updated immediately.
 
@@ -59,6 +60,9 @@ Whenever an article is published or shared, this file is updated immediately.
    - ✅ Published with `winter_scarf_coat_layering.jpg` photo & direct link to `https://sidhusviews.com/article-winter-styling-without-looking-bulky.html`: [Threads Post (Dec 22)](https://www.threads.com/@gurdeep.6303/post/DhPY9rlI82T)
 5. **Reddit (`u/Successful_Offer_230`)**:
    - ✅ Updated profile bio & added clickable Social Link **`Sidhu's Views` → `https://sidhusviews.com`** (verified live on [`u/Successful_Offer_230`](https://www.reddit.com/user/Successful_Offer_230/)). Holding off on self-promo posts/AI images until karma builds naturally through helpful comments.
+6. **Facebook Page (`Sidhu's Views`)**:
+   - ✅ Converted old `Motivational Zone` Page into [**Sidhu's Views**](https://www.facebook.com/profile.php?id=61560412213327) (`Personal blog`, clean Bio, `https://sidhusviews.com`, no public phone/email/WhatsApp, no friend invites sent).
+   - ✅ Created & uploaded matching official brand assets: `images/sidhus_views_cover.png` (1640×624) and `images/sidhus_views_logo.jpg` (forest-green `SV` feather monogram).
 
 ### 20 December 2026
 1. **Website Publication & New Category (`Fashion & Style` — Pillar 6)**:
