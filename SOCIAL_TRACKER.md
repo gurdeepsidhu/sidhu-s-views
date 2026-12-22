@@ -57,6 +57,8 @@ Whenever an article is published or shared, this file is updated immediately.
 
 4. **Threads (`@gurdeep.6303`)**:
    - ✅ Published with `winter_scarf_coat_layering.jpg` photo & direct link to `https://sidhusviews.com/article-winter-styling-without-looking-bulky.html`: [Threads Post (Dec 22)](https://www.threads.com/@gurdeep.6303/post/DhPY9rlI82T)
+5. **Reddit (`u/Successful_Offer_230`)**:
+   - ✅ Updated profile bio & added clickable Social Link **`Sidhu's Views` → `https://sidhusviews.com`** (verified live on [`u/Successful_Offer_230`](https://www.reddit.com/user/Successful_Offer_230/)). Holding off on self-promo posts/AI images until karma builds naturally through helpful comments.
 
 ### 20 December 2026
 1. **Website Publication & New Category (`Fashion & Style` — Pillar 6)**:
