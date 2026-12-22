@@ -34,7 +34,7 @@ Whenever an article is published or shared, this file is updated immediately.
 | 14 | **एक परफेक्ट मकान से खूबसूरत घर तक / The Soulful Indian Home** (`article-modern-vs-traditional-indian-home-hi.html` & `article-modern-vs-traditional-indian-home.html`) | Decor | ⏳ Queued Import | ⏳ Queued (`r/IndianHomeDecor` / `r/indiasocial`) | ⏳ Queued | 🔄 Auto-Syncing (rss.xml) |
 | 15 | **Winter Self-Care for Busy Women / सर्दियों की नरम धूप और हमारा अपना ख्याल** (`article-winter-slow-self-care-busy-women.html` & `article-winter-slow-self-care-busy-women-hi.html`) | Lifestyle | ✅ [Published on Medium (Nov 30)](https://medium.com/@gurdeepsidhu171/the-realistic-winter-self-care-guide-for-busy-women-5-smart-pillars-for-head-to-toe-glow-81ff6f55bcd0) | ⏳ Ready (`r/TwoXIndia` / `r/indiasocial`) | ⏳ Ready | ✅ **Pinned (Nov 30)** &amp; 🔄 Auto-Syncing (rss.xml) |
 | 16 | **White Razais, Sunlit Cots & Gajar ka Halwa / सफ़ेद रज़ाई, धूप की चारपाई और गाजर का हलवा** (`article-90s-winter-childhood-memories.html` & `article-90s-winter-childhood-memories-hi.html`) | Journal | ⏳ Ready to Import | ⏳ Ready (`r/indiasocial` / `r/Hindi`) | ⏳ Ready | 🔄 Auto-Syncing (rss.xml) |
-| 17 | **Peak Winter Styling Without Looking Bulky / कड़ाके की सर्दियों में बिना भारी लगे सलीकेदार और आधुनिक कैसे दिखें** (`article-winter-styling-without-looking-bulky.html` & `article-winter-styling-without-looking-bulky-hi.html`) | Fashion & Style | ⏳ Ready to Import | ⏳ Ready (`r/IndianFashionAddicts` / `r/indiasocial`) | ⏳ Ready | ✅ **5 Pins Published (Dec 22)** &amp; RSS |
+| 17 | **Peak Winter Styling Without Looking Bulky / कड़ाके की सर्दियों में बिना भारी लगे सलीकेदार और आधुनिक कैसे दिखें** (`article-winter-styling-without-looking-bulky.html` & `article-winter-styling-without-looking-bulky-hi.html`) | Fashion & Style | ✅ [Published (Dec 22)](https://medium.com/@gurdeepsidhu171/how-to-look-put-together-in-peak-winter-without-looking-bulky-2026-guide-11b5141985e7) | ⏳ Ready (`r/IndianFashionAddicts` / `r/indiasocial`) | ⏳ Ready | ✅ **5 Pins Published (Dec 22)** &amp; RSS |
 
 ---
 
@@ -51,6 +51,9 @@ Whenever an article is published or shared, this file is updated immediately.
      - [*Espresso Brown & Burgundy Winter Outfit | 2026 Weekend Coffee Look*](https://in.pinterest.com/pin/160018593005196619/) (`winter_style_idea_weekend.jpg`)
      - [*Smart Relaxed Winter Work Outfit | Camel Blazer & Oatmeal Trousers*](https://in.pinterest.com/pin/160018593005196621/) (`winter_style_idea_office.jpg`)
      - [*How to Wear Ethnic Kurta & Pashmina in Winter Without Bulk*](https://in.pinterest.com/pin/160018593005196624/) (`winter_ethnic_shawl_look.jpg`)
+
+3. **Medium (`@gurdeepsidhu171`)**:
+   - ✅ Published (with canonical link pointing to `https://sidhusviews.com/article-winter-styling-without-looking-bulky.html`): [*How to Look Put-Together in Peak Winter Without Looking Bulky (2026 Guide)*](https://medium.com/@gurdeepsidhu171/how-to-look-put-together-in-peak-winter-without-looking-bulky-2026-guide-11b5141985e7) — Topics: `Fashion`, `Winter`, `Style`, `Lifestyle`, `Clothing`. All 5 editorial images verified.
 
 ### 20 December 2026
 1. **Website Publication & New Category (`Fashion & Style` — Pillar 6)**:
