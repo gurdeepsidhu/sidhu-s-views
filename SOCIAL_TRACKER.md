@@ -1,6 +1,6 @@
 # SOCIAL_TRACKER.md — Sidhu's Views Social Media & Syndication Tracker
 
-Last Updated: December 20, 2026
+Last Updated: December 22, 2026
 
 This tracker records every post, story, thread, and pin shared across all external platforms:
 - **Medium**: [`@gurdeepsidhu171`](https://medium.com/@gurdeepsidhu171)
@@ -39,6 +39,10 @@ Whenever an article is published or shared, this file is updated immediately.
 ---
 
 ## 📅 Chronological Activity Log
+
+### 22 December 2026
+1. **Quora (`Gurdeep Sidhu`)**:
+   - ✅ Answered: [*What clothes should i wear during winter season?*](https://www.quora.com/What-clothes-should-i-wear-during-winter-season/answer/Gurdeep-Sidhu-8) linking directly to `https://sidhusviews.com/article-winter-styling-without-looking-bulky.html`.
 
 ### 20 December 2026
 1. **Website Publication & New Category (`Fashion & Style` — Pillar 6)**:
