@@ -46,7 +46,8 @@ Whenever an article is published or shared, this file is updated immediately.
 1. **Instagram (`@sidhusviews`)**:
    - ✅ Account appeal approved & unlocked! Live at [`@sidhusviews`](https://www.instagram.com/sidhusviews/).
    - ✅ Uploaded official forest-green `SV` feather logo (`images/sidhus_views_logo.jpg`), set Bio with `sidhusviews.com`, and disabled *"Show account suggestions on profiles"* for privacy.
-   - ⏳ Next: Add clickable `https://sidhusviews.com` link in Bio via Instagram mobile app (desktop web disables links field), and publish first post!
+   - ✅ Published first 3-slide carousel post (`winter_scarf_coat_layering.jpg`, `winter_styling_hero.jpg`, `winter_style_idea_weekend.jpg`, Original framing): [Instagram Carousel (Dec 23)](https://www.instagram.com/sidhusviews/p/DhR6re6konN/)
+   - ⏳ Next: Add clickable `https://sidhusviews.com` link in Bio via Instagram mobile app (desktop web disables links field).
 
 ### 22 December 2026
 1. **Quora (`Gurdeep Sidhu`)**:
