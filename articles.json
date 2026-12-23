@@ -82,6 +82,46 @@
   ],
   "articles": [
     {
+      "id": "article-gentle-reset-2027-hi",
+      "file": "article-gentle-reset-2027-hi.html",
+      "url": "https://sidhusviews.com/article-gentle-reset-2027-hi.html",
+      "title": "2027 की एक मीठी शुरुआत: आसान आदतें और ऐसे संकल्प जो वाकई टिके रहें",
+      "category": "lifestyle",
+      "categoryLabel": "धीमा जीवन और सलीका (हिंदी)",
+      "pillar": 4,
+      "publishDate": "2026-12-23",
+      "lastmod": "2026-12-23",
+      "priority": "0.9",
+      "description": "हल्की मुस्कान और काम के टिप्स के साथ घर, फ़ोन, पैसे और रोज़मर्रा की आदतों का शांत रिसेट—और 2027 के लिए ऐसे आसान संकल्प जो फ़रवरी तक टूटें नहीं।",
+      "heroImage": "images/reset_2027_hero.jpg",
+      "readTime": "7 min read",
+      "relatedArticles": [
+        "article-winter-slow-self-care-busy-women-hi.html",
+        "article-slow-morning-ritual-hi.html"
+      ],
+      "indexable": true
+    },
+    {
+      "id": "article-gentle-reset-2027",
+      "file": "article-gentle-reset-2027.html",
+      "url": "https://sidhusviews.com/article-gentle-reset-2027.html",
+      "title": "A Gentle Reset for 2027: Simple Habits & New Year Resolutions That Actually Stick",
+      "category": "lifestyle",
+      "categoryLabel": "Slow Living & Habits",
+      "pillar": 4,
+      "publishDate": "2026-12-23",
+      "lastmod": "2026-12-23",
+      "priority": "0.9",
+      "description": "A lighthearted, practical year-end reset for your home, phone, money, and daily routine—plus realistic 2027 New Year resolutions built on micro-habits and habit stacking.",
+      "heroImage": "images/reset_2027_hero.jpg",
+      "readTime": "7 min read",
+      "relatedArticles": [
+        "article-winter-slow-self-care-busy-women.html",
+        "article-slow-morning-ritual.html"
+      ],
+      "indexable": true
+    },
+    {
       "id": "article-winter-styling-without-looking-bulky-hi",
       "file": "article-winter-styling-without-looking-bulky-hi.html",
       "url": "https://sidhusviews.com/article-winter-styling-without-looking-bulky-hi.html",

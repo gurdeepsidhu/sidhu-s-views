@@ -36,14 +36,18 @@ Whenever an article is published or shared, this file is updated immediately.
 | 14 | **एक परफेक्ट मकान से खूबसूरत घर तक / The Soulful Indian Home** (`article-modern-vs-traditional-indian-home-hi.html` & `article-modern-vs-traditional-indian-home.html`) | Decor | ⏳ Queued Import | ⏳ Queued (`r/IndianHomeDecor` / `r/indiasocial`) | ⏳ Queued | 🔄 Auto-Syncing (rss.xml) |
 | 15 | **Winter Self-Care for Busy Women / सर्दियों की नरम धूप और हमारा अपना ख्याल** (`article-winter-slow-self-care-busy-women.html` & `article-winter-slow-self-care-busy-women-hi.html`) | Lifestyle | ✅ [Published on Medium (Nov 30)](https://medium.com/@gurdeepsidhu171/the-realistic-winter-self-care-guide-for-busy-women-5-smart-pillars-for-head-to-toe-glow-81ff6f55bcd0) | ⏳ Ready (`r/TwoXIndia` / `r/indiasocial`) | ⏳ Ready | ✅ **Pinned (Nov 30)** &amp; 🔄 Auto-Syncing (rss.xml) |
 | 16 | **White Razais, Sunlit Cots & Gajar ka Halwa / सफ़ेद रज़ाई, धूप की चारपाई और गाजर का हलवा** (`article-90s-winter-childhood-memories.html` & `article-90s-winter-childhood-memories-hi.html`) | Journal | ⏳ Ready to Import | ⏳ Ready (`r/indiasocial` / `r/Hindi`) | ⏳ Ready | 🔄 Auto-Syncing (rss.xml) |
-| 17 | **Peak Winter Styling Without Looking Bulky / कड़ाके की सर्दियों में बिना भारी लगे सलीकेदार और आधुनिक कैसे दिखें** (`article-winter-styling-without-looking-bulky.html` & `article-winter-styling-without-looking-bulky-hi.html`) | Fashion & Style | ✅ [Published (Dec 22)](https://medium.com/@gurdeepsidhu171/how-to-look-put-together-in-peak-winter-without-looking-bulky-2026-guide-11b5141985e7) | ⏳ Ready (`r/IndianFashionAddicts` / `r/indiasocial`) | ✅ [Posted (Dec 22)](https://www.threads.com/@gurdeep.6303/post/DhPY9rlI82T) | ✅ **5 Pins Published (Dec 22)** &amp; RSS |
+| 17 | **Peak Winter Styling Without Looking Bulky / कड़ाके की सर्दियों में बिना भारी लगे सलीकेदार और आधुनिक कैसे दिखें** (`article-winter-styling-without-looking-bulky.html` & `article-winter-styling-without-looking-bulky-hi.html`) | Fashion & Style | ✅ [Published (Dec 22)](https://medium.com/@gurdeepsidhu171/how-to-look-put-together-in-peak-winter-without-looking-bulky-2026-guide-11b5141985e7) | ⏳ Profile Bio Live | ✅ [Posted (Dec 22)](https://www.threads.com/@gurdeep.6303/post/DhPY9rlI82T) | ✅ **5 Pins Published (Dec 22)** &amp; RSS |
+| 18 | **A Gentle Reset for 2027 / 2027 की एक मीठी शुरुआत** (`article-gentle-reset-2027.html` & `article-gentle-reset-2027-hi.html`) | Slow Living | ⏳ Ready to Import | ⏳ Profile Bio Live | ⏳ Ready | 🔄 Auto-Syncing (rss.xml) |
 
 ---
 
 ## 📅 Chronological Activity Log
 
 ### 23 December 2026
-1. **Instagram (`@sidhusviews`)**:
+1. **Website Publication (Pillar 4 — Slow Living & Habits)**:
+   - ✅ Published synchronized bilingual pair: *A Gentle Reset for 2027: Simple Habits & New Year Resolutions That Actually Stick / 2027 की एक मीठी शुरुआत: आसान आदतें और ऐसे संकल्प जो वाकई टिके रहें* (`article-gentle-reset-2027.html` & `article-gentle-reset-2027-hi.html`) with 3 custom editorial images (`reset_2027_hero.jpg`, `reset_2027_home_corner.jpg`, `reset_2027_quiet_evening.jpg`).
+   - ✅ Registered in `articles.json`, linked from `explore.html` & `index.html`, built & validated via `publish.py`.
+2. **Instagram (`@sidhusviews`)**:
    - ✅ Account appeal approved & unlocked! Live at [`@sidhusviews`](https://www.instagram.com/sidhusviews/).
    - ✅ Uploaded official forest-green `SV` feather logo (`images/sidhus_views_logo.jpg`), set Bio with `sidhusviews.com`, and disabled *"Show account suggestions on profiles"* for privacy.
    - ✅ Published first 3-slide carousel post (`winter_scarf_coat_layering.jpg`, `winter_styling_hero.jpg`, `winter_style_idea_weekend.jpg`, Original framing): [Instagram Carousel (Dec 23)](https://www.instagram.com/sidhusviews/p/DhR6re6konN/)
