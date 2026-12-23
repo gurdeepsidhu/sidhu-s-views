@@ -1,6 +1,6 @@
 # SOCIAL_TRACKER.md — Sidhu's Views Social Media & Syndication Tracker
 
-Last Updated: December 22, 2026
+Last Updated: December 23, 2026
 
 This tracker records every post, story, thread, and pin shared across all external platforms:
 - **Medium**: [`@gurdeepsidhu171`](https://medium.com/@gurdeepsidhu171)
@@ -10,6 +10,7 @@ This tracker records every post, story, thread, and pin shared across all extern
 - **Pinterest**: [`gurdeepsidhu171`](https://in.pinterest.com/gurdeepsidhu171/)
 - **Quora**: [`Gurdeep Sidhu`](https://www.quora.com/profile/Gurdeep-Sidhu-8)
 - **Facebook Page**: [`Sidhu's Views`](https://www.facebook.com/profile.php?id=61560412213327)
+- **Instagram**: [`@sidhusviews`](https://www.instagram.com/sidhusviews/)
 
 Whenever an article is published or shared, this file is updated immediately.
 
@@ -40,6 +41,12 @@ Whenever an article is published or shared, this file is updated immediately.
 ---
 
 ## 📅 Chronological Activity Log
+
+### 23 December 2026
+1. **Instagram (`@sidhusviews`)**:
+   - ✅ Account appeal approved & unlocked! Live at [`@sidhusviews`](https://www.instagram.com/sidhusviews/).
+   - ✅ Uploaded official forest-green `SV` feather logo (`images/sidhus_views_logo.jpg`), set Bio with `sidhusviews.com`, and disabled *"Show account suggestions on profiles"* for privacy.
+   - ⏳ Next: Add clickable `https://sidhusviews.com` link in Bio via Instagram mobile app (desktop web disables links field), and publish first post!
 
 ### 22 December 2026
 1. **Quora (`Gurdeep Sidhu`)**:
