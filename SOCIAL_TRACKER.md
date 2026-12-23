@@ -37,7 +37,7 @@ Whenever an article is published or shared, this file is updated immediately.
 | 15 | **Winter Self-Care for Busy Women / सर्दियों की नरम धूप और हमारा अपना ख्याल** (`article-winter-slow-self-care-busy-women.html` & `article-winter-slow-self-care-busy-women-hi.html`) | Lifestyle | ✅ [Published on Medium (Nov 30)](https://medium.com/@gurdeepsidhu171/the-realistic-winter-self-care-guide-for-busy-women-5-smart-pillars-for-head-to-toe-glow-81ff6f55bcd0) | ⏳ Ready (`r/TwoXIndia` / `r/indiasocial`) | ⏳ Ready | ✅ **Pinned (Nov 30)** &amp; 🔄 Auto-Syncing (rss.xml) |
 | 16 | **White Razais, Sunlit Cots & Gajar ka Halwa / सफ़ेद रज़ाई, धूप की चारपाई और गाजर का हलवा** (`article-90s-winter-childhood-memories.html` & `article-90s-winter-childhood-memories-hi.html`) | Journal | ⏳ Ready to Import | ⏳ Ready (`r/indiasocial` / `r/Hindi`) | ⏳ Ready | 🔄 Auto-Syncing (rss.xml) |
 | 17 | **Peak Winter Styling Without Looking Bulky / कड़ाके की सर्दियों में बिना भारी लगे सलीकेदार और आधुनिक कैसे दिखें** (`article-winter-styling-without-looking-bulky.html` & `article-winter-styling-without-looking-bulky-hi.html`) | Fashion & Style | ✅ [Published (Dec 22)](https://medium.com/@gurdeepsidhu171/how-to-look-put-together-in-peak-winter-without-looking-bulky-2026-guide-11b5141985e7) | ⏳ Profile Bio Live | ✅ [Posted (Dec 22)](https://www.threads.com/@gurdeep.6303/post/DhPY9rlI82T) | ✅ **5 Pins Published (Dec 22)** &amp; RSS |
-| 18 | **A Gentle Reset for 2027 / 2027 की एक मीठी शुरुआत** (`article-gentle-reset-2027.html` & `article-gentle-reset-2027-hi.html`) | Slow Living | ⏳ Ready to Import | ⏳ Profile Bio Live | ⏳ Ready | 🔄 Auto-Syncing (rss.xml) |
+| 18 | **A Gentle Reset for 2027 / 2027 की एक मीठी शुरुआत** (`article-gentle-reset-2027.html` & `article-gentle-reset-2027-hi.html`) | Slow Living | ✅ [Published (Dec 23)](https://medium.com/@gurdeepsidhu171/a-gentle-reset-for-2027-simple-habits-new-year-resolutions-that-actually-stick-b70f66059875) | ⏳ Profile Bio Live | ⏳ Evening (7–9 PM IST) | ✅ **3 Pins Published (Dec 23)** &amp; RSS |
 
 ---
 
@@ -46,7 +46,12 @@ Whenever an article is published or shared, this file is updated immediately.
 ### 23 December 2026
 1. **Website Publication (Pillar 4 — Slow Living & Habits)**:
    - ✅ Published synchronized bilingual pair: *A Gentle Reset for 2027: Simple Habits & New Year Resolutions That Actually Stick / 2027 की एक मीठी शुरुआत: आसान आदतें और ऐसे संकल्प जो वाकई टिके रहें* (`article-gentle-reset-2027.html` & `article-gentle-reset-2027-hi.html`) with 3 custom editorial images (`reset_2027_hero.jpg`, `reset_2027_home_corner.jpg`, `reset_2027_quiet_evening.jpg`).
-   - ✅ Registered in `articles.json`, linked from `explore.html` & `index.html`, built & validated via `publish.py`.
+   - ✅ Registered in `articles.json`, linked from `explore.html` & `index.html`, built & validated via `publish.py`, and live on `sidhusviews.com` (`06f65f0`).
+   - ✅ **Pinterest (`gurdeepsidhu171`)**: Created public board [**Slow Living & New Year 2027**](https://in.pinterest.com/gurdeepsidhu171/slow-living-new-year-2027/) and published **3 Pins** linking directly to `https://sidhusviews.com/article-gentle-reset-2027.html`:
+     - [*A Gentle Reset for 2027: Simple Habits That Actually Stick*](https://in.pinterest.com/pin/160018593005199055/) (`reset_2027_hero.jpg`)
+     - [*Step 1 for 2027: Reset One Calm Corner at Home*](https://in.pinterest.com/pin/160018593005199056/) (`reset_2027_home_corner.jpg`)
+     - [*Trade Late-Night Scrolling for a Quiet Evening Reset*](https://in.pinterest.com/pin/160018593005199057/) (`reset_2027_quiet_evening.jpg`)
+   - ✅ **Medium (`@gurdeepsidhu171`)**: Imported & published publicly (with verified canonical link to `sidhusviews.com` + all 4 FAQ Q&As restored + 5 topics): [A Gentle Reset for 2027](https://medium.com/@gurdeepsidhu171/a-gentle-reset-for-2027-simple-habits-new-year-resolutions-that-actually-stick-b70f66059875)
 2. **Instagram (`@sidhusviews`)**:
    - ✅ Account appeal approved & unlocked! Live at [`@sidhusviews`](https://www.instagram.com/sidhusviews/).
    - ✅ Uploaded official forest-green `SV` feather logo (`images/sidhus_views_logo.jpg`), set Bio with `sidhusviews.com`, and disabled *"Show account suggestions on profiles"* for privacy.
