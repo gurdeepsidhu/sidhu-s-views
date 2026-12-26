@@ -43,6 +43,13 @@ Whenever an article is published or shared, this file is updated immediately.
 
 ## 📅 Chronological Activity Log
 
+### 26 December 2026
+1. **General Branded Post (`The 15-Day Online Shopping Rule`, `post1_branded.png`)**:
+   - ✅ Published on [**Instagram (`@sidhusviews`)**](https://www.instagram.com/sidhusviews/p/DhZi5_gOIJD/) (4:5 uncropped).
+   - ✅ Published strictly on [**Facebook Page (`Sidhu's Views`)**](https://www.facebook.com/permalink.php?story_fbid=pfbid025SySL65ydCkeBHZbXUwcyNur5HyQn51TXKNMnDr8TnsWJ8QYPTwEqrfyhcFP7BpWl&id=61560412213327) with EN & HI links to the 2027 Gentle Reset guide (zero personal share).
+2. **Next Article Plan**:
+   - 📝 Shared blueprint for Gurdeep's self-written New Year personal essay: *When Nobody Claps for You at the Start / जब शुरुआत में कोई तालियाँ नहीं बजाता* (Journal).
+
 ### 23 December 2026
 1. **Website Publication (Pillar 4 — Slow Living & Habits)**:
    - ✅ Published synchronized bilingual pair: *A Gentle Reset for 2027: Simple Habits & New Year Resolutions That Actually Stick / 2027 की एक मीठी शुरुआत: आसान आदतें और ऐसे संकल्प जो वाकई टिके रहें* (`article-gentle-reset-2027.html` & `article-gentle-reset-2027-hi.html`) with 3 custom editorial images (`reset_2027_hero.jpg`, `reset_2027_home_corner.jpg`, `reset_2027_quiet_evening.jpg`).
@@ -57,7 +64,7 @@ Whenever an article is published or shared, this file is updated immediately.
    - ✅ **Threads (`@gurdeep.6303`)**: Published post with `reset_2027_hero.jpg` + direct link: [Threads Post (Dec 23)](https://www.threads.com/@gurdeep.6303/post/DhSYTVKI6zx)
    - ✅ **Quora (`Gurdeep Sidhu`)**: Answered [*How can I make my New Year's resolutions stick (longer)?*](https://qr.ae/pFfEwN) linking directly to `https://sidhusviews.com/article-gentle-reset-2027.html`.
    - ✅ **General Branded Post (`Ask Sidhu's Views — Reader Requests`, `post3_branded.png`)**: Published on both [Instagram (`@sidhusviews`)](https://www.instagram.com/sidhusviews/p/DhSZIxjOtwO/) (3rd post — completes top row!) and [Facebook Page (`Sidhu's Views`)](https://www.facebook.com/permalink.php?story_fbid=pfbid024bwHi9emRtoSLcMTqk2f6MQdspKsvS4rwZQGJQdFJgcnPSjp8BaFT1EAQE85avwyl&id=61560412213327) (strictly on Page, zero personal share).
-   - 📋 **Queued Branded Weekly Cards (IG + FB 4:5 ready in session scratch):** Sat Dec 26 (`post1_branded.png` — *15-Day Online Shopping Rule*), Sun Dec 27 (`post2_branded.png` — *Leaving in 2026 vs. Taking into 2027*).
+   - 📋 **Queued Branded Weekly Card (IG + FB 4:5 ready in session scratch):** Sun Dec 27 (`post2_branded.png` — *Leaving in 2026 vs. Taking into 2027*).
 2. **Instagram (`@sidhusviews`)**:
    - ✅ Account appeal approved & unlocked! Live at [`@sidhusviews`](https://www.instagram.com/sidhusviews/).
    - ✅ Uploaded official forest-green `SV` feather logo (`images/sidhus_views_logo.jpg`), set Bio with `sidhusviews.com`, and disabled *"Show account suggestions on profiles"* for privacy.
