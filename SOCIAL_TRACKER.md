@@ -61,6 +61,7 @@ Whenever an article is published or shared, this file is updated immediately.
    - ✅ **Threads (`@gurdeep.6303`)**: Published post with `nobody_claps_hero.jpg` + direct link: [Threads Post (Dec 26)](https://www.threads.com/@gurdeep.6303/post/DhaRvN1I-kU)
 3. **Quora (`Gurdeep Sidhu`)**:
    - ✅ Answered [*Why does tidying one small corner change my mood at home?*](https://www.quora.com/Why-does-tidying-one-small-corner-change-my-mood-at-home/answer/Gurdeep-Sidhu-8) (only 1 prior answer — top visibility!) linking directly to `https://sidhusviews.com/article-gentle-reset-2027.html`.
+   - ✅ Answered [*How do people keep going when nobody notices?*](https://www.quora.com/How-do-people-keep-going-when-nobody-notices/answer/Gurdeep-Sidhu-8) (previously unanswered — #1 answer with image!) linking directly to `https://sidhusviews.com/article-when-nobody-claps.html`.
 
 ### 23 December 2026
 1. **Website Publication (Pillar 4 — Slow Living & Habits)**:
