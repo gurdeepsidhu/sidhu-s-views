@@ -59,6 +59,8 @@ Whenever an article is published or shared, this file is updated immediately.
    - ✅ **Instagram (`@sidhusviews`)**: Published 3-slide carousel (`nobody_claps_hero.jpg`, `nobody_claps_night_lamp.jpg`, `nobody_claps_milestones.jpg`): [Instagram Carousel (Dec 26)](https://www.instagram.com/sidhusviews/p/DhaQvi9El9m/)
    - ✅ **Facebook Page (`Sidhu's Views`)**: Published strictly on Page with `nobody_claps_hero.jpg` + EN & HI direct links (zero personal share): [Facebook Page Post (Dec 26)](https://www.facebook.com/permalink.php?story_fbid=pfbid0v8VaGKYSxuCLzVY5gMcdBqgWqKAHv5hKH9M4EnB6Po4BRhoATDkPoNhRyjknUc96l&id=61560412213327)
    - ✅ **Threads (`@gurdeep.6303`)**: Published post with `nobody_claps_hero.jpg` + direct link: [Threads Post (Dec 26)](https://www.threads.com/@gurdeep.6303/post/DhaRvN1I-kU)
+3. **Quora (`Gurdeep Sidhu`)**:
+   - ✅ Answered [*Why does tidying one small corner change my mood at home?*](https://www.quora.com/Why-does-tidying-one-small-corner-change-my-mood-at-home/answer/Gurdeep-Sidhu-8) (only 1 prior answer — top visibility!) linking directly to `https://sidhusviews.com/article-gentle-reset-2027.html`.
 
 ### 23 December 2026
 1. **Website Publication (Pillar 4 — Slow Living & Habits)**:
