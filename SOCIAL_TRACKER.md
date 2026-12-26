@@ -38,7 +38,7 @@ Whenever an article is published or shared, this file is updated immediately.
 | 16 | **White Razais, Sunlit Cots & Gajar ka Halwa / सफ़ेद रज़ाई, धूप की चारपाई और गाजर का हलवा** (`article-90s-winter-childhood-memories.html` & `article-90s-winter-childhood-memories-hi.html`) | Journal | ⏳ Ready to Import | ⏳ Ready (`r/indiasocial` / `r/Hindi`) | ⏳ Ready | 🔄 Auto-Syncing (rss.xml) |
 | 17 | **Peak Winter Styling Without Looking Bulky / कड़ाके की सर्दियों में बिना भारी लगे सलीकेदार और आधुनिक कैसे दिखें** (`article-winter-styling-without-looking-bulky.html` & `article-winter-styling-without-looking-bulky-hi.html`) | Fashion & Style | ✅ [Published (Dec 22)](https://medium.com/@gurdeepsidhu171/how-to-look-put-together-in-peak-winter-without-looking-bulky-2026-guide-11b5141985e7) | ⏳ Profile Bio Live | ✅ [Posted (Dec 22)](https://www.threads.com/@gurdeep.6303/post/DhPY9rlI82T) | ✅ **5 Pins Published (Dec 22)** &amp; RSS |
 | 18 | **A Gentle Reset for 2027 / 2027 की एक मीठी शुरुआत** (`article-gentle-reset-2027.html` & `article-gentle-reset-2027-hi.html`) | Slow Living | ✅ [Published (Dec 23)](https://medium.com/@gurdeepsidhu171/a-gentle-reset-for-2027-simple-habits-new-year-resolutions-that-actually-stick-b70f66059875) | ⏳ Profile Bio Live | ✅ [Posted (Dec 23)](https://www.threads.com/@gurdeep.6303/post/DhSYTVKI6zx) | ✅ **3 Pins Published (Dec 23)** &amp; RSS |
-| 19 | **When Nobody Claps for You at the Start / जब शुरुआत में कोई तालियाँ नहीं बजाता** (`article-when-nobody-claps.html` & `article-when-nobody-claps-hi.html`) | Journal | ⏳ Ready to Import | ⏳ Profile Bio Live | ⏳ Ready | 🔄 Auto-Syncing (rss.xml) |
+| 19 | **When Nobody Claps for You at the Start / जब शुरुआत में कोई तालियाँ नहीं बजाता** (`article-when-nobody-claps.html` & `article-when-nobody-claps-hi.html`) | Journal | ✅ [Published (Dec 26)](https://medium.com/@gurdeepsidhu171/when-nobody-claps-for-you-at-the-start-ea194e6340a6) | ⏳ Profile Bio Live | ✅ [Posted (Dec 26)](https://www.threads.com/@gurdeep.6303/post/DhaRvN1I-kU) | ✅ **3 Pins Published (Dec 26)** &amp; RSS |
 
 ---
 
@@ -50,7 +50,15 @@ Whenever an article is published or shared, this file is updated immediately.
    - ✅ Published strictly on [**Facebook Page (`Sidhu's Views`)**](https://www.facebook.com/permalink.php?story_fbid=pfbid025SySL65ydCkeBHZbXUwcyNur5HyQn51TXKNMnDr8TnsWJ8QYPTwEqrfyhcFP7BpWl&id=61560412213327) with EN & HI links to the 2027 Gentle Reset guide (zero personal share).
 2. **Website Publication (Pillar 3 — Journal & Nostalgia)**:
    - ✅ Published synchronized bilingual essay (universal for every profession, gender-neutral Hindi, 3 distinct editorial images): *When Nobody Claps for You at the Start / जब शुरुआत में कोई तालियाँ नहीं बजाता* (`article-when-nobody-claps.html` & `article-when-nobody-claps-hi.html`).
-   - ✅ Registered in `articles.json`, featured on `index.html`, `explore.html`, and `journal.html`, built & validated via `publish.py`.
+   - ✅ Registered in `articles.json`, featured on `index.html`, `explore.html`, and `journal.html`, built & validated via `publish.py`, and live on `sidhusviews.com` (`b9ff921`).
+   - ✅ **Medium (`@gurdeepsidhu171`)**: Imported & published publicly (verified canonical to `sidhusviews.com` + Medium comment CTA + 5 topics): [When Nobody Claps for You at the Start](https://medium.com/@gurdeepsidhu171/when-nobody-claps-for-you-at-the-start-ea194e6340a6)
+   - ✅ **Pinterest (`gurdeepsidhu171`)**: Published **3 Pins** to [**Slow Living & New Year 2027**](https://in.pinterest.com/gurdeepsidhu171/slow-living-new-year-2027/) linking directly to `https://sidhusviews.com/article-when-nobody-claps.html`:
+     - [*When Nobody Claps for You at the Start*](https://in.pinterest.com/pin/160018593005205756/) (`nobody_claps_hero.jpg`)
+     - [*That Midnight Doubt When Nobody Notices Yet*](https://in.pinterest.com/pin/160018593005205758/) (`nobody_claps_night_lamp.jpg`)
+     - [*Stepping Into 2027: Clapping for Your Own Quiet Start*](https://in.pinterest.com/pin/160018593005205759/) (`nobody_claps_milestones.jpg`)
+   - ✅ **Instagram (`@sidhusviews`)**: Published 3-slide carousel (`nobody_claps_hero.jpg`, `nobody_claps_night_lamp.jpg`, `nobody_claps_milestones.jpg`): [Instagram Carousel (Dec 26)](https://www.instagram.com/sidhusviews/p/DhaQvi9El9m/)
+   - ✅ **Facebook Page (`Sidhu's Views`)**: Published strictly on Page with `nobody_claps_hero.jpg` + EN & HI direct links (zero personal share): [Facebook Page Post (Dec 26)](https://www.facebook.com/permalink.php?story_fbid=pfbid0v8VaGKYSxuCLzVY5gMcdBqgWqKAHv5hKH9M4EnB6Po4BRhoATDkPoNhRyjknUc96l&id=61560412213327)
+   - ✅ **Threads (`@gurdeep.6303`)**: Published post with `nobody_claps_hero.jpg` + direct link: [Threads Post (Dec 26)](https://www.threads.com/@gurdeep.6303/post/DhaRvN1I-kU)
 
 ### 23 December 2026
 1. **Website Publication (Pillar 4 — Slow Living & Habits)**:
