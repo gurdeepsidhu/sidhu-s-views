@@ -38,6 +38,7 @@ Whenever an article is published or shared, this file is updated immediately.
 | 16 | **White Razais, Sunlit Cots & Gajar ka Halwa / सफ़ेद रज़ाई, धूप की चारपाई और गाजर का हलवा** (`article-90s-winter-childhood-memories.html` & `article-90s-winter-childhood-memories-hi.html`) | Journal | ⏳ Ready to Import | ⏳ Ready (`r/indiasocial` / `r/Hindi`) | ⏳ Ready | 🔄 Auto-Syncing (rss.xml) |
 | 17 | **Peak Winter Styling Without Looking Bulky / कड़ाके की सर्दियों में बिना भारी लगे सलीकेदार और आधुनिक कैसे दिखें** (`article-winter-styling-without-looking-bulky.html` & `article-winter-styling-without-looking-bulky-hi.html`) | Fashion & Style | ✅ [Published (Dec 22)](https://medium.com/@gurdeepsidhu171/how-to-look-put-together-in-peak-winter-without-looking-bulky-2026-guide-11b5141985e7) | ⏳ Profile Bio Live | ✅ [Posted (Dec 22)](https://www.threads.com/@gurdeep.6303/post/DhPY9rlI82T) | ✅ **5 Pins Published (Dec 22)** &amp; RSS |
 | 18 | **A Gentle Reset for 2027 / 2027 की एक मीठी शुरुआत** (`article-gentle-reset-2027.html` & `article-gentle-reset-2027-hi.html`) | Slow Living | ✅ [Published (Dec 23)](https://medium.com/@gurdeepsidhu171/a-gentle-reset-for-2027-simple-habits-new-year-resolutions-that-actually-stick-b70f66059875) | ⏳ Profile Bio Live | ✅ [Posted (Dec 23)](https://www.threads.com/@gurdeep.6303/post/DhSYTVKI6zx) | ✅ **3 Pins Published (Dec 23)** &amp; RSS |
+| 19 | **When Nobody Claps for You at the Start / जब शुरुआत में कोई तालियाँ नहीं बजाता** (`article-when-nobody-claps.html` & `article-when-nobody-claps-hi.html`) | Journal | ⏳ Ready to Import | ⏳ Profile Bio Live | ⏳ Ready | 🔄 Auto-Syncing (rss.xml) |
 
 ---
 
@@ -47,8 +48,9 @@ Whenever an article is published or shared, this file is updated immediately.
 1. **General Branded Post (`The 15-Day Online Shopping Rule`, `post1_branded.png`)**:
    - ✅ Published on [**Instagram (`@sidhusviews`)**](https://www.instagram.com/sidhusviews/p/DhZi5_gOIJD/) (4:5 uncropped).
    - ✅ Published strictly on [**Facebook Page (`Sidhu's Views`)**](https://www.facebook.com/permalink.php?story_fbid=pfbid025SySL65ydCkeBHZbXUwcyNur5HyQn51TXKNMnDr8TnsWJ8QYPTwEqrfyhcFP7BpWl&id=61560412213327) with EN & HI links to the 2027 Gentle Reset guide (zero personal share).
-2. **Next Article Plan**:
-   - 📝 Shared blueprint for Gurdeep's self-written New Year personal essay: *When Nobody Claps for You at the Start / जब शुरुआत में कोई तालियाँ नहीं बजाता* (Journal).
+2. **Website Publication (Pillar 3 — Journal & Nostalgia)**:
+   - ✅ Published synchronized bilingual essay (universal for every profession, gender-neutral Hindi, 3 distinct editorial images): *When Nobody Claps for You at the Start / जब शुरुआत में कोई तालियाँ नहीं बजाता* (`article-when-nobody-claps.html` & `article-when-nobody-claps-hi.html`).
+   - ✅ Registered in `articles.json`, featured on `index.html`, `explore.html`, and `journal.html`, built & validated via `publish.py`.
 
 ### 23 December 2026
 1. **Website Publication (Pillar 4 — Slow Living & Habits)**:

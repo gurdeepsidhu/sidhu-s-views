@@ -82,6 +82,46 @@
   ],
   "articles": [
     {
+      "id": "article-when-nobody-claps-hi",
+      "file": "article-when-nobody-claps-hi.html",
+      "url": "https://sidhusviews.com/article-when-nobody-claps-hi.html",
+      "title": "जब शुरुआत में कोई तालियाँ नहीं बजाता",
+      "category": "journal",
+      "categoryLabel": "यादें और संस्मरण (हिंदी)",
+      "pillar": 3,
+      "publishDate": "2026-12-26",
+      "lastmod": "2026-12-26",
+      "priority": "0.9",
+      "description": "शून्य से शुरुआत करने वाले हर इंसान के नाम—रिफ़्रेश बटन, ठंडी पड़ती चाय, रात वाला छोटा-सा शक, दो लफ़्ज़ों का अनजान कमेंट और उस खामोश आज़ादी की कहानी।",
+      "heroImage": "images/nobody_claps_hero.jpg",
+      "readTime": "6 min read",
+      "relatedArticles": [
+        "article-gentle-reset-2027-hi.html",
+        "article-90s-winter-childhood-memories-hi.html"
+      ],
+      "indexable": true
+    },
+    {
+      "id": "article-when-nobody-claps",
+      "file": "article-when-nobody-claps.html",
+      "url": "https://sidhusviews.com/article-when-nobody-claps.html",
+      "title": "When Nobody Claps for You at the Start",
+      "category": "journal",
+      "categoryLabel": "Journal & Nostalgia",
+      "pillar": 3,
+      "publishDate": "2026-12-26",
+      "lastmod": "2026-12-26",
+      "priority": "0.9",
+      "description": "An honest, warm reflection on starting from zero—refresh buttons, cold tea, midnight doubt, two-word comments, and the quiet freedom of building something before anyone watches.",
+      "heroImage": "images/nobody_claps_hero.jpg",
+      "readTime": "6 min read",
+      "relatedArticles": [
+        "article-gentle-reset-2027.html",
+        "article-90s-winter-childhood-memories.html"
+      ],
+      "indexable": true
+    },
+    {
       "id": "article-gentle-reset-2027-hi",
       "file": "article-gentle-reset-2027-hi.html",
       "url": "https://sidhusviews.com/article-gentle-reset-2027-hi.html",
