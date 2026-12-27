@@ -22,8 +22,8 @@ Whenever an article is published or shared, this file is updated immediately.
 
 | Date | Day | Today's Focus | Status |
 | :--- | :--- | :--- | :---: |
-| **Dec 27** | **Sun** | 1. ~~Post branded card `Leaving in 2026 vs. Taking into 2027` on **IG + FB Page**~~ ✅<br>2. ~~Publish new **Men's Styling** article (EN + HI, global + Indian, 3 real lookbook images)~~ ✅<br>3. Import **Cozy Winter Home Styling** to **Medium** + manual **Pinterest** pins | 🔄 Nearly Done |
-| **Dec 28** | **Mon** | 1. Syndicate **Men's Styling** → **Pinterest** (3–5 pins), **Medium**, **Threads**, **IG carousel**, **FB Page**<br>2. 1–2 **Quora** Men's Style answers (helpful + natural link) | ⏳ Pending |
+| **Dec 27** | **Sun** | 1. ~~Post branded card `Leaving in 2026 vs. Taking into 2027` on **IG + FB Page**~~ ✅<br>2. ~~Publish **Men's Winter Outfit Ideas** (EN + HI, 4 lookbook photos, affiliate-ready)~~ ✅<br>3. ~~Syndicate **Men's Outfit Ideas** → **Pinterest (4 Pins), Medium, Threads, IG (4-slide), FB Page (4-photo)**~~ ✅ | ✅ Done! |
+| **Dec 28** | **Mon** | 1. Import **Cozy Winter Home Styling Under ₹2,000** to **Medium** + manual **Pinterest** pins + **Threads**<br>2. 1–2 **Quora** Men's Style answers (helpful + natural link) | ⏳ Next |
 | **Dec 29** | **Tue** | 1. Old winter gem **White Razais (90s Winter)** → **Medium** import + **Pinterest** manual pins + **Threads**<br>2. Keep **Quora** A2A selective (only on-topic questions) | ⏳ Pending |
 | **Dec 30** | **Wed** | 1. Year-End push for **A Gentle Reset for 2027** (IG + FB Page + Threads)<br>2. Answer **Quora** New Year resolution questions (peak search day!) | ⏳ Pending |
 | **Dec 31** | **Thu** | 1. **New Year's Eve** warm reflection post (IG + FB Page + Threads) linking to **When Nobody Claps** / **Gentle Reset 2027**<br>2. Optional: 1 evergreen pin batch (*Reading Nook* / *Aesthetic Room*) | ⏳ Pending |
@@ -54,7 +54,7 @@ Whenever an article is published or shared, this file is updated immediately.
 | 17 | **Peak Winter Styling Without Looking Bulky / कड़ाके की सर्दियों में बिना भारी लगे सलीकेदार और आधुनिक कैसे दिखें** (`article-winter-styling-without-looking-bulky.html` & `article-winter-styling-without-looking-bulky-hi.html`) | Fashion & Style | ✅ [Published (Dec 22)](https://medium.com/@gurdeepsidhu171/how-to-look-put-together-in-peak-winter-without-looking-bulky-2026-guide-11b5141985e7) | ⏳ Profile Bio Live | ✅ [Posted (Dec 22)](https://www.threads.com/@gurdeep.6303/post/DhPY9rlI82T) | ✅ **5 Pins Published (Dec 22)** &amp; RSS |
 | 18 | **A Gentle Reset for 2027 / 2027 की एक मीठी शुरुआत** (`article-gentle-reset-2027.html` & `article-gentle-reset-2027-hi.html`) | Slow Living | ✅ [Published (Dec 23)](https://medium.com/@gurdeepsidhu171/a-gentle-reset-for-2027-simple-habits-new-year-resolutions-that-actually-stick-b70f66059875) | ⏳ Profile Bio Live | ✅ [Posted (Dec 23)](https://www.threads.com/@gurdeep.6303/post/DhSYTVKI6zx) | ✅ **3 Pins Published (Dec 23)** &amp; RSS |
 | 19 | **When Nobody Claps for You at the Start / जब शुरुआत में कोई तालियाँ नहीं बजाता** (`article-when-nobody-claps.html` & `article-when-nobody-claps-hi.html`) | Journal | ✅ [Published (Dec 26)](https://medium.com/@gurdeepsidhu171/when-nobody-claps-for-you-at-the-start-ea194e6340a6) | ⏳ Profile Bio Live | ✅ [Posted (Dec 26)](https://www.threads.com/@gurdeep.6303/post/DhaRvN1I-kU) | ✅ **3 Pins Published (Dec 26)** &amp; RSS |
-| 20 | **Winter Outfit Ideas for Men: 4 Clean, Modern Looks / पुरुषों के लिए सर्दियों के 4 शानदार आउटफिट आइडियाज़** (`article-mens-winter-styling-without-looking-bulky.html` & `article-mens-winter-styling-without-looking-bulky-hi.html`) | Fashion & Style | ⏳ Ready to Import (Dec 28) | ⏳ Profile Bio Live | ⏳ Ready (Dec 28) | 🔄 Auto-Syncing (`rss.xml`) + 3 Manual Pins (Dec 28) |
+| 20 | **Winter Outfit Ideas for Men: 4 Clean, Modern Looks / पुरुषों के लिए सर्दियों के 4 शानदार आउटफिट आइडियाज़** (`article-mens-winter-styling-without-looking-bulky.html` & `article-mens-winter-styling-without-looking-bulky-hi.html`) | Fashion & Style | ✅ [Published (Dec 27)](https://medium.com/@gurdeepsidhu171/winter-outfit-ideas-for-men-4-clean-modern-looks-3ef1527d4378) | ⏳ Profile Bio Live | ✅ [Posted (Dec 27)](https://www.threads.com/@gurdeep.6303/post/DhclMyNI6Nq) | ✅ **4 Pins Published (Dec 27)** &amp; RSS |
 
 ---
 
@@ -69,8 +69,17 @@ Whenever an article is published or shared, this file is updated immediately.
    - ✅ Marked *Diwali / Festive Wardrobe* as `Skipped (Seasonal)` across platforms (RSS only).
 
 3. **Website Publication (Pillar 6 — Fashion & Style, Menswear Edit)**:
-   - ✅ Published & upgraded synchronized bilingual pair (affiliate-ready *Key Pieces* lookbook format): *Winter Outfit Ideas for Men: 4 Clean, Modern Looks / पुरुषों के लिए सर्दियों के 4 शानदार आउटफिट आइडियाज़* (`article-mens-winter-styling-without-looking-bulky.html` & `article-mens-winter-styling-without-looking-bulky-hi.html`) with 3 editorial full-body lookbook photos (`men_winter_hero.jpg`, `men_winter_weekend.jpg`, `men_winter_office.jpg`).
-   - ✅ Registered in `articles.json`, featured on `index.html` and `explore.html`, validated (8 static pages, 40 articles, 0 errors), built (`sitemap.xml` 48 URLs, `rss.xml`, `sw.js`).
+   - ✅ Published & upgraded synchronized bilingual pair (affiliate-ready *Key Pieces* lookbook format): *Winter Outfit Ideas for Men: 4 Clean, Modern Looks / पुरुषों के लिए सर्दियों के 4 शानदार आउटफिट आइडियाज़* (`article-mens-winter-styling-without-looking-bulky.html` & `article-mens-winter-styling-without-looking-bulky-hi.html`) with 4 editorial full-body lookbook photos (`men_winter_hero.jpg`, `men_winter_office.jpg`, `men_winter_weekend.jpg`, `men_winter_ethnic_crossover.jpg`).
+   - ✅ Registered in `articles.json`, featured on `index.html` and `explore.html`, validated (8 static pages, 40 articles, 0 errors), built (`sitemap.xml` 48 URLs, `rss.xml`, `sw.js`), live (`05922f2`).
+   - ✅ **Pinterest (`gurdeepsidhu171`)**: Published **4 Pins** to [**Winter Fashion & Everyday Style**](https://in.pinterest.com/gurdeepsidhu171/winter-fashion-everyday-style/) (board count 5 → 9 Pins) linking directly to `https://sidhusviews.com/article-mens-winter-styling-without-looking-bulky.html`:
+     - [*Camel Overcoat & Cream Merino Turtleneck*](https://in.pinterest.com/pin/160018593005207818/) (`men_winter_hero.jpg`)
+     - [*Herringbone Blazer & Quarter-Zip*](https://in.pinterest.com/pin/160018593005207821/) (`men_winter_office.jpg`)
+     - [*Espresso Suede Blouson & Burgundy Roll-Neck*](https://in.pinterest.com/pin/160018593005207823/) (`men_winter_weekend.jpg`)
+     - [*Nehru Jacket & Black Turtleneck*](https://in.pinterest.com/pin/160018593005207824/) (`men_winter_ethnic_crossover.jpg`)
+   - ✅ **Medium (`@gurdeepsidhu171`)**: Imported & published publicly (4 photos + verified canonical URL + 5 topics): [Winter Outfit Ideas for Men: 4 Clean, Modern Looks](https://medium.com/@gurdeepsidhu171/winter-outfit-ideas-for-men-4-clean-modern-looks-3ef1527d4378)
+   - ✅ **Threads (`@gurdeep.6303`)**: Published with `men_winter_hero.jpg` + direct link: [Threads Post (Dec 27)](https://www.threads.com/@gurdeep.6303/post/DhclMyNI6Nq)
+   - ✅ **Instagram (`@sidhusviews`)**: Published 4-slide 4:5 Carousel (`men_winter_hero.jpg`, `men_winter_office.jpg`, `men_winter_weekend.jpg`, `men_winter_ethnic_crossover.jpg`): [Instagram Carousel (Dec 27)](https://www.instagram.com/sidhusviews/p/DhcljJzEszW/)
+   - ✅ **Facebook Page (`Sidhu's Views`)**: Published 4-photo post strictly on Page with EN & HI direct links (zero personal share): [Facebook Page Post (Dec 27)](https://www.facebook.com/permalink.php?story_fbid=pfbid02aBCAefMfSYk6dXmXcdn2FVLZyo2tNh7kiKWY2S1BanKW7uN6SKdYwVDSEJ6P4Le6l&id=61560412213327)
 
 ### 26 December 2026
 1. **General Branded Post (`The 15-Day Online Shopping Rule`, `post1_branded.png`)**:
