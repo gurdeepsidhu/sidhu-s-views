@@ -1,6 +1,6 @@
 # SOCIAL_TRACKER.md — Sidhu's Views Social Media & Syndication Tracker
 
-Last Updated: December 23, 2026
+Last Updated: December 27, 2026
 
 This tracker records every post, story, thread, and pin shared across all external platforms:
 - **Medium**: [`@gurdeepsidhu171`](https://medium.com/@gurdeepsidhu171)
@@ -16,12 +16,27 @@ Whenever an article is published or shared, this file is updated immediately.
 
 ---
 
+## 🚀 Active New Year Boom Schedule (Dec 27, 2026 – Jan 1, 2027)
+
+*Daily check-in rule: always check today's row below and remind Gurdeep first thing.*
+
+| Date | Day | Today's Focus | Status |
+| :--- | :--- | :--- | :---: |
+| **Dec 27** | **Sun** | 1. ~~Post branded card `Leaving in 2026 vs. Taking into 2027` on **IG + FB Page**~~ ✅<br>2. ~~Publish new **Men's Styling** article (EN + HI, global + Indian, 3 real lookbook images)~~ ✅<br>3. Import **Cozy Winter Home Styling** to **Medium** + manual **Pinterest** pins | 🔄 Nearly Done |
+| **Dec 28** | **Mon** | 1. Syndicate **Men's Styling** → **Pinterest** (3–5 pins), **Medium**, **Threads**, **IG carousel**, **FB Page**<br>2. 1–2 **Quora** Men's Style answers (helpful + natural link) | ⏳ Pending |
+| **Dec 29** | **Tue** | 1. Old winter gem **White Razais (90s Winter)** → **Medium** import + **Pinterest** manual pins + **Threads**<br>2. Keep **Quora** A2A selective (only on-topic questions) | ⏳ Pending |
+| **Dec 30** | **Wed** | 1. Year-End push for **A Gentle Reset for 2027** (IG + FB Page + Threads)<br>2. Answer **Quora** New Year resolution questions (peak search day!) | ⏳ Pending |
+| **Dec 31** | **Thu** | 1. **New Year's Eve** warm reflection post (IG + FB Page + Threads) linking to **When Nobody Claps** / **Gentle Reset 2027**<br>2. Optional: 1 evergreen pin batch (*Reading Nook* / *Aesthetic Room*) | ⏳ Pending |
+| **Jan 1** | **Fri** | 1. **Happy New Year 2027** greeting post (IG + FB Page + Threads)<br>2. Fresh **GA4** check-in plan for January! | ⏳ Pending |
+
+---
+
 ## 📌 Master Article Syndication Status
 
 | # | Article Slug & Title | Category | Medium (`@gurdeepsidhu171`) | Reddit (`u/Background_Step_2582`) | Threads | Pinterest RSS (`gurdeepsidhu171`) |
 | :- | :--- | :--- | :---: | :---: | :---: | :---: |
 | 1 | **3D Daisy Granny Square** (`article-crochet-daisy-granny-square.html`) | Crafts | ✅ Posted (Nov 11) | ⏳ Next (`r/crochet`) | ⏳ Pending | ✅ **Pinned (Dec 16)** &amp; RSS |
-| 2 | **Diwali / Festive Wardrobe** (`article-effortless-festive-wardrobe.html`) | Fashion & Style | ⏳ Pending | ⏳ Pending | ⏳ Pending | 🔄 Auto-Syncing (rss.xml) |
+| 2 | **Diwali / Festive Wardrobe** (`article-effortless-festive-wardrobe.html`) | Fashion & Style | ⏭️ Skipped (Seasonal) | ⏭️ Skipped (Seasonal) | ⏭️ Skipped (Seasonal) | 🔄 RSS Only (Skip manual) |
 | 3 | **Balcony Chai Corner** (`article-budget-balcony-chai-corner.html`) | Decor | ⏳ Pending | ⏳ Next (`r/IndianHomeDecor`) | ⏳ Pending | ✅ **Pinned (Dec 16)** &amp; RSS |
 | 4 | **Notes from a Highway Dhaba** (`article-highway-dhaba.html`) | Travel | ⏳ Pending | ⏳ Pending | ⏳ Pending | 🔄 Auto-Syncing (rss.xml) |
 | 5 | **Handmade Yarn Coasters** (`article-handmade-yarn-coasters.html`) | Crafts | ✅ Posted (Sep 30) | ⏳ Pending | ⏳ Pending | 🔄 Auto-Syncing (rss.xml) |
@@ -39,10 +54,23 @@ Whenever an article is published or shared, this file is updated immediately.
 | 17 | **Peak Winter Styling Without Looking Bulky / कड़ाके की सर्दियों में बिना भारी लगे सलीकेदार और आधुनिक कैसे दिखें** (`article-winter-styling-without-looking-bulky.html` & `article-winter-styling-without-looking-bulky-hi.html`) | Fashion & Style | ✅ [Published (Dec 22)](https://medium.com/@gurdeepsidhu171/how-to-look-put-together-in-peak-winter-without-looking-bulky-2026-guide-11b5141985e7) | ⏳ Profile Bio Live | ✅ [Posted (Dec 22)](https://www.threads.com/@gurdeep.6303/post/DhPY9rlI82T) | ✅ **5 Pins Published (Dec 22)** &amp; RSS |
 | 18 | **A Gentle Reset for 2027 / 2027 की एक मीठी शुरुआत** (`article-gentle-reset-2027.html` & `article-gentle-reset-2027-hi.html`) | Slow Living | ✅ [Published (Dec 23)](https://medium.com/@gurdeepsidhu171/a-gentle-reset-for-2027-simple-habits-new-year-resolutions-that-actually-stick-b70f66059875) | ⏳ Profile Bio Live | ✅ [Posted (Dec 23)](https://www.threads.com/@gurdeep.6303/post/DhSYTVKI6zx) | ✅ **3 Pins Published (Dec 23)** &amp; RSS |
 | 19 | **When Nobody Claps for You at the Start / जब शुरुआत में कोई तालियाँ नहीं बजाता** (`article-when-nobody-claps.html` & `article-when-nobody-claps-hi.html`) | Journal | ✅ [Published (Dec 26)](https://medium.com/@gurdeepsidhu171/when-nobody-claps-for-you-at-the-start-ea194e6340a6) | ⏳ Profile Bio Live | ✅ [Posted (Dec 26)](https://www.threads.com/@gurdeep.6303/post/DhaRvN1I-kU) | ✅ **3 Pins Published (Dec 26)** &amp; RSS |
+| 20 | **Men's Winter Styling Without Looking Bulky / कड़ाके की सर्दियों में पुरुष बिना भारी लगे स्मार्ट कैसे दिखें** (`article-mens-winter-styling-without-looking-bulky.html` & `article-mens-winter-styling-without-looking-bulky-hi.html`) | Fashion & Style | ⏳ Ready to Import (Dec 28) | ⏳ Profile Bio Live | ⏳ Ready (Dec 28) | 🔄 Auto-Syncing (`rss.xml`) + 3 Manual Pins (Dec 28) |
 
 ---
 
 ## 📅 Chronological Activity Log
+
+### 27 December 2026
+1. **General Branded Post (`Year-End Check-In: Leaving in 2026 vs. Taking into 2027`, `post2_branded.png`)**:
+   - ✅ Published on [**Instagram (`@sidhusviews`)**](https://www.instagram.com/sidhusviews/p/DhcbTuWIdwm/) (4:5 uncropped).
+   - ✅ Published strictly on [**Facebook Page (`Sidhu's Views`)**](https://www.facebook.com/permalink.php?story_fbid=pfbid0YPZ5qZ1hr5iGxuJ5WNM6CiYPSrboA2u4BnKUZzF8iiDtFN2SXmFTVZQWa8L16Sobl&id=61560412213327) with EN & HI links to *A Gentle Reset for 2027* (zero personal share).
+2. **Schedule & Tracker Cleanup**:
+   - ✅ Saved Dec 27 – Jan 1 **New Year Boom Schedule** at the top of `SOCIAL_TRACKER.md`.
+   - ✅ Marked *Diwali / Festive Wardrobe* as `Skipped (Seasonal)` across platforms (RSS only).
+
+3. **Website Publication (Pillar 6 — Fashion & Style, Menswear Edit)**:
+   - ✅ Published synchronized bilingual pair: *How Men Can Look Sharp in Peak Winter Without Looking Bulky / कड़ाके की सर्दियों में पुरुष बिना भारी लगे सलीकेदार और स्मार्ट कैसे दिखें* (`article-mens-winter-styling-without-looking-bulky.html` & `article-mens-winter-styling-without-looking-bulky-hi.html`) with 3 editorial full-body lookbook photos (`men_winter_hero.jpg`, `men_winter_weekend.jpg`, `men_winter_office.jpg`).
+   - ✅ Registered in `articles.json`, featured on `index.html` and `explore.html`, validated (8 static pages, 40 articles, 0 errors), built (`sitemap.xml` 48 URLs, `rss.xml`, `sw.js`).
 
 ### 26 December 2026
 1. **General Branded Post (`The 15-Day Online Shopping Rule`, `post1_branded.png`)**:
@@ -78,7 +106,7 @@ Whenever an article is published or shared, this file is updated immediately.
    - ✅ **Threads (`@gurdeep.6303`)**: Published post with `reset_2027_hero.jpg` + direct link: [Threads Post (Dec 23)](https://www.threads.com/@gurdeep.6303/post/DhSYTVKI6zx)
    - ✅ **Quora (`Gurdeep Sidhu`)**: Answered [*How can I make my New Year's resolutions stick (longer)?*](https://qr.ae/pFfEwN) linking directly to `https://sidhusviews.com/article-gentle-reset-2027.html`.
    - ✅ **General Branded Post (`Ask Sidhu's Views — Reader Requests`, `post3_branded.png`)**: Published on both [Instagram (`@sidhusviews`)](https://www.instagram.com/sidhusviews/p/DhSZIxjOtwO/) (3rd post — completes top row!) and [Facebook Page (`Sidhu's Views`)](https://www.facebook.com/permalink.php?story_fbid=pfbid024bwHi9emRtoSLcMTqk2f6MQdspKsvS4rwZQGJQdFJgcnPSjp8BaFT1EAQE85avwyl&id=61560412213327) (strictly on Page, zero personal share).
-   - 📋 **Queued Branded Weekly Card (IG + FB 4:5 ready in session scratch):** Sun Dec 27 (`post2_branded.png` — *Leaving in 2026 vs. Taking into 2027*).
+   - ✅ **Queued Branded Weekly Card (posted Dec 27):** Sun Dec 27 (`post2_branded.png` — *Leaving in 2026 vs. Taking into 2027*).
 2. **Instagram (`@sidhusviews`)**:
    - ✅ Account appeal approved & unlocked! Live at [`@sidhusviews`](https://www.instagram.com/sidhusviews/).
    - ✅ Uploaded official forest-green `SV` feather logo (`images/sidhus_views_logo.jpg`), set Bio with `sidhusviews.com`, and disabled *"Show account suggestions on profiles"* for privacy.

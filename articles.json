@@ -82,6 +82,46 @@
   ],
   "articles": [
     {
+      "id": "article-mens-winter-styling-without-looking-bulky-hi",
+      "file": "article-mens-winter-styling-without-looking-bulky-hi.html",
+      "url": "https://sidhusviews.com/article-mens-winter-styling-without-looking-bulky-hi.html",
+      "title": "कड़ाके की सर्दियों में पुरुष बिना भारी लगे सलीकेदार और स्मार्ट कैसे दिखें",
+      "category": "fashion",
+      "categoryLabel": "फैशन और स्टाइल (हिंदी)",
+      "pillar": 6,
+      "publishDate": "2026-12-27",
+      "lastmod": "2026-12-27",
+      "priority": "0.9",
+      "description": "पुरुषों के लिए 2026–2027 की आधुनिक विंटर स्टाइलिंग गाइड: पतली गर्म मेरिनो परत, कैमल ओवरकोट, सुएड जैकेट और सीधे फिट के ट्राउज़र से स्मार्ट दिखने के आसान नियम।",
+      "heroImage": "images/men_winter_hero.jpg",
+      "readTime": "7 min read",
+      "relatedArticles": [
+        "article-winter-styling-without-looking-bulky-hi.html",
+        "article-gentle-reset-2027-hi.html"
+      ],
+      "indexable": true
+    },
+    {
+      "id": "article-mens-winter-styling-without-looking-bulky",
+      "file": "article-mens-winter-styling-without-looking-bulky.html",
+      "url": "https://sidhusviews.com/article-mens-winter-styling-without-looking-bulky.html",
+      "title": "How Men Can Look Sharp in Peak Winter Without Looking Bulky",
+      "category": "fashion",
+      "categoryLabel": "Fashion & Style",
+      "pillar": 6,
+      "publishDate": "2026-12-27",
+      "lastmod": "2026-12-27",
+      "priority": "0.9",
+      "description": "A modern 2026–2027 menswear winter layering guide: invisible warmth, relaxed straight-leg wool trousers, camel overcoats, suede blousons, and warm earth-tone palettes.",
+      "heroImage": "images/men_winter_hero.jpg",
+      "readTime": "7 min read",
+      "relatedArticles": [
+        "article-winter-styling-without-looking-bulky.html",
+        "article-gentle-reset-2027.html"
+      ],
+      "indexable": true
+    },
+    {
       "id": "article-when-nobody-claps-hi",
       "file": "article-when-nobody-claps-hi.html",
       "url": "https://sidhusviews.com/article-when-nobody-claps-hi.html",
